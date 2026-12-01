@@ -145,3 +145,19 @@ footer .re{margin-top:18px;padding-top:14px;border-top:1px solid #ffffff1a}
 .posts i{font-style:normal;color:var(--sub)}
 .posts a:hover b{color:var(--ritz)}
 @media(max-width:640px){.posts a{grid-template-columns:1fr auto;gap:6px 10px}.posts .cat{grid-column:1/-1;justify-self:start}}
+
+/* trust bar */
+.trust{padding:8px 0 8px}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tb{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.tb b{display:block;font-size:16px;font-weight:800}
+.tb span{font-size:13px;color:var(--sub)}
+@media(max-width:820px){.trust .wrap{grid-template-columns:1fr 1fr}}
+/* faq */
+.qa{margin-top:22px;display:grid;gap:10px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.qa summary{cursor:pointer;font-weight:800;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:after{content:"+";color:var(--ritz);font-size:20px;line-height:1}
+.qa details[open] summary:after{content:"−"}
+.qa p{margin-top:10px;color:var(--sub);font-size:15px}
