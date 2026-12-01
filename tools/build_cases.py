@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""ritz/cases/cases.json -> /ritz/cases 카드 + 홈 '직접 다녀온 현장' 3개 + sitemap lastmod.
+순서: json에 적힌 순서 그대로 (맨 앞 = 가장 먼저 보임). 새 사례는 정기(regular) 먼저, 그다음 최신순으로 끼워 넣을 것."""
+import json, re, html, datetime, pathlib
+R = pathlib.Path(__file__).resolve().parent.parent
+cases = json.loads((R/'ritz/cases/cases.json').read_text(encoding='utf-8'))
+e = html.escape
+def card(c):
+    b = '<span class="b1">Before</span><span class="b2">After</span>' if c.get('badges') else ''
+    return (f'    <a class="case" data-t="{" ".join(c["t"])}" href="{e(c["href"])}" target="_blank" rel="noopener">\n'
+            f'      <div class="ph"><img src="/img/cases/{c["img"]}.jpg" alt="{e(c["title"])}" loading="lazy">{b}</div>\n'
+            f'      <div class="bd"><div class="meta"><span class="tag">{e(c["tag"])}</span><span class="area">{e(c["area"])}</span></div>\n'
+            f'      <h3>{e(c["title"])}</h3>\n      <p>{e(c["desc"])}</p>\n      <span class="more">{e(c.get("more","작업 보기 →"))}</span></div>\n    </a>\n')
+def hcard(c):
+    return (f'    <a class="hcase" href="/ritz/cases/"><img src="/img/cases/{c["img"]}.jpg" alt="{e(c["title"])}">'
+            f'<div><span class="tag" style="--cl:var(--ritz-l);--c:var(--ritz)">{e(c["tag"])}</span><h3>{e(c["title"])}</h3></div></a>\n')
+p = R/'ritz/cases/index.html'; s = p.read_text(encoding='utf-8')
+s = re.sub(r'(<div class="cases">\n).*?(  </div>\n  <div class="morebox">)', lambda m: m.group(1)+''.join(card(c) for c in cases)+m.group(2), s, flags=re.S)
+p.write_text(s, encoding='utf-8')
+h = R/'index.html'; t = h.read_text(encoding='utf-8')
+t = re.sub(r'(<div class="hcases">\n).*?(  </div>\n</div></section>)', lambda m: m.group(1)+''.join(hcard(c) for c in cases[:3])+m.group(2), t, flags=re.S)
+h.write_text(t, encoding='utf-8')
+today = datetime.date.today().isoformat()
+sm = R/'sitemap.xml'; x = sm.read_text(encoding='utf-8')
+x = re.sub(r'(<loc>https://earningplace.kr/ritz/cases/</loc><lastmod>)[^<]+', r'\g<1>'+today, x)
+x = re.sub(r'(<loc>https://earningplace.kr/</loc><lastmod>)[^<]+', r'\g<1>'+today, x)
+sm.write_text(x, encoding='utf-8')
+print(f'built {len(cases)} cases')
