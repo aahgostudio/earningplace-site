@@ -21,7 +21,11 @@ img{max-width:100%;display:block}
 .brand i{width:28px;height:28px;border-radius:8px;background:var(--hq);display:grid;place-items:center;color:var(--gold);font-style:normal;font-size:14px}
 .nav nav{display:flex;gap:18px;font-size:14px;color:var(--sub)}
 .nav nav a:hover{color:var(--ink)}
-@media(max-width:640px){.nav nav{display:none}}
+@media(max-width:640px){
+  .nav nav{gap:6px}
+  .nav nav a{display:none}
+  .nav nav a.m{display:inline-flex;align-items:center;height:32px;padding:0 12px;border:1px solid var(--line);border-radius:99px;background:#fff;font-size:13px;font-weight:700;color:var(--ink)}
+}
 
 /* hero */
 .hero{padding:48px 0 24px}
@@ -37,6 +41,7 @@ img{max-width:100%;display:block}
 .btn.fill{background:var(--hq);border-color:var(--hq);color:#fff}
 .btn.ritz{background:var(--ritz);border-color:var(--ritz);color:#fff}
 .btn.ghost{background:transparent}
+.btn.kakao{background:#FEE500;border-color:#FEE500;color:#191919}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:28px}}
 
 /* floors */
@@ -107,6 +112,8 @@ img{max-width:100%;display:block}
 footer{background:#14182B;color:#9EA4BA;font-size:13px;padding:34px 0 46px}
 footer b{color:#fff}
 footer .row{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px}
+footer .staff{margin-left:auto;color:#9EA4BA;text-decoration:underline;text-underline-offset:3px}
+footer .staff:hover{color:#fff}
 footer .re{margin-top:18px;padding-top:14px;border-top:1px solid #ffffff1a}
 
 /* sticky mobile call */
