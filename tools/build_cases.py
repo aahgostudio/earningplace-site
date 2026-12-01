@@ -16,8 +16,9 @@ V = json.loads((R/'ritz/cases/videos.json').read_text(encoding='utf-8'))
 def reel(v):
     return (f'    <div class="reel"><video src="/video/cases/{v["id"]}.mp4" poster="/video/cases/{v["id"]}.jpg" muted loop playsinline preload="metadata"></video>'
             f'<span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">{e(v["tag"])}</span><b>{e(v["title"])}</b><i>{e(v["note"])}</i></div></div>\n')
-def fill_reels(t):
-    return re.sub(r'(<div class="reels">\n).*?(  </div><!--/reels-->)', lambda m: m.group(1)+''.join(reel(v) for v in V)+m.group(2), t, flags=re.S)
+def fill_reels(t, n=None):
+    vs = V if n is None else V[:n]
+    return re.sub(r'(<div class="reels">\n).*?(  </div><!--/reels-->)', lambda m: m.group(1)+''.join(reel(v) for v in vs)+m.group(2), t, flags=re.S)
 def hcard(c):
     return (f'    <a class="hcase" href="/ritz/cases/"><img src="/img/cases/{c["img"]}.jpg" alt="{e(c["title"])}">'
             f'<div><span class="tag" style="--cl:var(--ritz-l);--c:var(--ritz)">{e(c["tag"])}</span><h3>{e(c["title"])}</h3></div></a>\n')
@@ -27,11 +28,11 @@ s = fill_reels(s)
 p.write_text(s, encoding='utf-8')
 h = R/'index.html'; t = h.read_text(encoding='utf-8')
 t = re.sub(r'(<div class="hcases">\n).*?(  </div><!--/hcases-->)', lambda m: m.group(1)+''.join(hcard(c) for c in cases[:3])+m.group(2), t, flags=re.S)
-t = fill_reels(t)
+t = fill_reels(t, 4)
 h.write_text(t, encoding='utf-8')
 rz = R/'ritz/index.html'; rt = rz.read_text(encoding='utf-8')
 rt = re.sub(r'(<div class="hcases">\n).*?(  </div><!--/hcases-->)', lambda m: m.group(1)+''.join(hcard(c) for c in cases[:3])+m.group(2), rt, flags=re.S)
-rt = fill_reels(rt)
+rt = fill_reels(rt, 4)
 rz.write_text(rt, encoding='utf-8')
 today = datetime.date.today().isoformat()
 sm = R/'sitemap.xml'; x = sm.read_text(encoding='utf-8')
