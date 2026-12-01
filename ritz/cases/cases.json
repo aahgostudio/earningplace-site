@@ -136,6 +136,40 @@
   "src": "05 특수/260807(금)_양정동_양지로3_비둘기"
  },
  {
+  "id": "beomilro-8",
+  "date": "2026-11-30",
+  "t": [
+   "move"
+  ],
+  "img": "beomilro-8",
+  "badges": true,
+  "tag": "이사청소",
+  "area": "부산진구 · 아파트 8평",
+  "title": "창틀 레일 홈, 두껍게 쌓인 먼지까지",
+  "desc": "창틀 레일, 주방 상판·쿡탑 아래, 싱크볼, 냉장고·수납장 속, 욕실 배수구까지.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261130(월)_부산진구_범일로192번길 아파트_이사청소_8평",
+  "video": "beomilro8"
+ },
+ {
+  "id": "jaesong-oneroom",
+  "date": "2026-11-30",
+  "t": [
+   "move"
+  ],
+  "img": "jaesong-oneroom",
+  "badges": true,
+  "tag": "퇴실청소",
+  "area": "해운대구 재송동 · 원룸 8평",
+  "title": "세탁기 입구 얼룩까지, 다음 분을 위해",
+  "desc": "방 바닥, 주방 싱크, 욕실 변기·수전, 세탁기 입구·뚜껑, 벽걸이 에어컨 필터, 창틀 레일.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261130(월)_재송동_원룸_퇴실청소_8평",
+  "video": "jaesongone"
+ },
+ {
   "id": "udong-86",
   "date": "2026-11-28",
   "t": [
@@ -150,6 +184,73 @@
   "href": "https://blog.naver.com/landys_earningplace",
   "more": "작업 보기 →",
   "src": "01 입주·이사/261128(토)_우동_아파트_이사청소_86평"
+ },
+ {
+  "id": "namgu-33",
+  "date": "2026-11-25",
+  "t": [
+   "move"
+  ],
+  "img": "namgu-33",
+  "badges": true,
+  "tag": "이사청소",
+  "area": "남구 · 아파트 33평",
+  "title": "공사 먼지 내려앉은 욕실 바닥까지",
+  "desc": "문틀 보호필름 자국, 붙박이장·수납장 속, 창틀 레일, 주방 후드, 욕실 배수구까지.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261125(수)_남구_수영로 아파트_이사청소_33평"
+ },
+ {
+  "id": "suyeong-op21",
+  "date": "2026-11-22",
+  "t": [
+   "move"
+  ],
+  "img": "suyeong-op21",
+  "badges": true,
+  "tag": "이사청소",
+  "area": "수영구 · 오피스텔 21평",
+  "title": "방 바닥 부스러기부터 후드 필터 속까지",
+  "desc": "방 바닥, 창틀 레일, 주방 싱크·후드 필터, 욕실 배수구, 수납장 속, 시스템에어컨까지.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261122(일)_수영구_수영로 오피스텔_이사청소_21평",
+  "video": "suyeongop"
+ },
+ {
+  "id": "dongnae-ho",
+  "date": "2026-11-21",
+  "t": [
+   "move"
+  ],
+  "img": "dongnae-ho",
+  "badges": true,
+  "tag": "입주 호실청소",
+  "area": "동래구 · 아파트",
+  "title": "비닐 그대로 남은 욕실, 새집처럼",
+  "desc": "샤워부스 비닐과 자재 부스러기, 주방, 방 바닥, 창틀, 수납장 서랍 속까지.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261121(토)_동래구_아시아드대로 아파트_호실청소",
+  "video": "dongnaeho"
+ },
+ {
+  "id": "jwacheon-22",
+  "date": "2026-11-19",
+  "t": [
+   "move"
+  ],
+  "img": "jwacheon-22",
+  "badges": true,
+  "tag": "이사청소",
+  "area": "동구 좌천동 · 아파트 22평",
+  "title": "베란다 바닥 묵은 때부터 가스레인지까지",
+  "desc": "베란다 바닥 물때, 가스레인지, 욕실 배수구, 창틀 레일, 수납장, 방 바닥까지.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261119(목)_좌천동_아파트_이사청소_22평",
+  "video": "jwacheon"
  },
  {
   "id": "haeundae-47",
@@ -167,6 +268,22 @@
   "more": "작업 보기 →",
   "src": "01 입주·이사/261118(수)_해운대구_세실로 아파트_이사청소_47평",
   "video": "haeundae47"
+ },
+ {
+  "id": "yangjeong-3room",
+  "date": "2026-11-13",
+  "t": [
+   "move"
+  ],
+  "img": "yangjeong-3room",
+  "badges": true,
+  "tag": "퇴실청소",
+  "area": "부산진구 양정동 · 쓰리룸",
+  "title": "가구 뒤 먼지 걷고, 방 바닥 결이 살아나게",
+  "desc": "침대 옆 틈과 가구 뒤 바닥 먼지, 욕실, 주방, 창틀 레일까지.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261113(금)_양정동_해강 쓰리룸_퇴실청소"
  },
  {
   "id": "jwadong-byeoksan",
@@ -187,6 +304,89 @@
   "video": "byeoksan"
  },
  {
+  "id": "maison-14",
+  "date": "2026-11-10",
+  "t": [
+   "move"
+  ],
+  "img": "maison-14",
+  "badges": true,
+  "tag": "퇴실청소",
+  "area": "부산 · 14평",
+  "title": "배수구 속 머리카락부터 창틀 레일까지",
+  "desc": "욕실 배수구, 주방 후드, 창틀 레일까지 다음 입주 준비 끝.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261110(화)_메종나인_퇴실청소_14평"
+ },
+ {
+  "id": "yeonsan-apt",
+  "date": "2026-11-08",
+  "t": [
+   "move"
+  ],
+  "img": "yeonsan-apt",
+  "badges": true,
+  "tag": "이사청소",
+  "area": "연제구 연산동 · 아파트",
+  "title": "창틀 레일 홈부터 주방 하부장까지",
+  "desc": "창틀 레일, 주방 후드, 하부장 속까지 빈집 구석구석.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261108(일)_연산동_아파트_이사청소"
+ },
+ {
+  "id": "mangmi-op",
+  "date": "2026-11-07",
+  "t": [
+   "move"
+  ],
+  "img": "mangmi-op",
+  "badges": true,
+  "tag": "퇴실청소",
+  "area": "수영구 망미동 · 오피스텔",
+  "title": "창틀 레일 홈부터 수납장 안까지",
+  "desc": "창틀 레일, 하이라이트 상판, 싱크대 배수구, 세면대, 붙박이장·수납장 안쪽.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261107(토)_망미동_세영리첸시아_퇴실청소",
+  "video": "mangmi"
+ },
+ {
+  "id": "yangjeong-20",
+  "date": "2026-11-06",
+  "t": [
+   "move"
+  ],
+  "img": "yangjeong-20",
+  "badges": true,
+  "tag": "이사청소",
+  "area": "부산진구 양정동 · 복층 20평",
+  "title": "계단 있는 복층, 공간별로 하나씩",
+  "desc": "서랍·수납장을 다 열고 시작해서 주방, 계단, 위층까지 공간별로 정리했어요.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261106(금)_양정동_주상복합_이사청소_20평",
+  "video": "yangjeong20"
+ },
+ {
+  "id": "samun-11",
+  "date": "2026-11-06",
+  "t": [
+   "move"
+  ],
+  "img": "samun-11",
+  "badges": true,
+  "tag": "퇴실청소",
+  "area": "김해 삼문동 · 원룸 11평",
+  "title": "누런 후드 필터, 원래 색으로",
+  "desc": "후드 필터, 가스레인지 버너 받침·상판, 싱크대 배수구까지 분해 세척.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261106(금)_김해 삼문동_피오니빌_퇴실청소_11평",
+  "video": "samun"
+ },
+ {
   "id": "changwon-forena",
   "date": "2026-11-05",
   "t": [
@@ -202,5 +402,57 @@
   "more": "작업 보기 →",
   "src": "01 입주·이사/261105(목)_창원 성산구_포레나대원_이사청소_35평",
   "video": "forena"
+ },
+ {
+  "id": "yeonsan-16",
+  "date": "2026-11-05",
+  "t": [
+   "move"
+  ],
+  "img": "yeonsan-16",
+  "badges": true,
+  "tag": "이사청소",
+  "area": "연제구 연산동 · 16평",
+  "title": "세면대 물때, 테두리까지 하얗게",
+  "desc": "욕실 배수구, 변기 아래 이음부, 세면대·수전, 타일 줄눈까지.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261105(목)_연산동_양지맨션_이사청소_16평",
+  "video": "yeonsan16"
+ },
+ {
+  "id": "mangmi-sk",
+  "date": "2026-11-01",
+  "t": [
+   "move",
+   "floor"
+  ],
+  "img": "mangmi-sk",
+  "badges": true,
+  "tag": "인테리어 후 청소",
+  "area": "수영구 망미동 · 아파트 35평",
+  "title": "공사 먼지 걷어내고, 새로 고친 집 그대로",
+  "desc": "창틀 레일, 주방 서랍, 에어컨 필터, 다용도실 바닥, 욕실, 수납장까지.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261101(일)_망미동_수영SK뷰_부분인테리어청소_35평",
+  "video": "mangmisk"
+ },
+ {
+  "id": "choryang-14",
+  "date": "2026-10-30",
+  "t": [
+   "move"
+  ],
+  "img": "choryang-14",
+  "badges": true,
+  "tag": "이사청소",
+  "area": "동구 초량동 · 복층 오피스텔 14평",
+  "title": "싱크볼 물때부터 에어컨 필터까지",
+  "desc": "싱크볼 물때, 인덕션, 냉장고 선반·서랍, 에어컨 필터, 욕실 환풍구·배수구, 수납장.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "src": "01 입주·이사/261030(금)_초량동_고관로 오피스텔_이사청소_14평",
+  "video": "choryang"
  }
 ]
