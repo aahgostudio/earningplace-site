@@ -14,7 +14,7 @@
 <meta property="og:description" content="현장과 경영을 함께 짓는 회사, 어닝플레이스. 리츠종합클린 · 아고스튜디오 · 리츠부동산">
 <meta property="og:url" content="https://earningplace.kr/">
 <meta property="og:image" content="https://earningplace.kr/img/cases/public.jpg">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=1201c">
 </head>
 <body class="has-mcall">
 <header class="nav"><div class="wrap">
@@ -50,13 +50,14 @@
     <a class="hcase" href="/ritz/cases/"><img src="/img/cases/jaesong.jpg" alt="계단참 하얀 얼룩, 광이 살아나게"><div><span class="tag" style="--cl:var(--ritz-l);--c:var(--ritz)">계단 정기청소</span><h3>계단참 하얀 얼룩, 광이 살아나게</h3></div></a>
     <a class="hcase" href="/ritz/cases/"><img src="/img/cases/jidaeru.jpg" alt="월요일 출근 전, 조용히 끝내는 정기청소"><div><span class="tag" style="--cl:var(--ritz-l);--c:var(--ritz)">사무실 정기청소</span><h3>월요일 출근 전, 조용히 끝내는 정기청소</h3></div></a>
   </div><!--/hcases-->
-  <div class="reelhead"><b>▶ 현장 영상</b><span>소리 없이 자동으로 재생돼요 · 눌러서 크게 보기</span></div>
+  <div class="reelhead"><b>▶ 현장 영상</b><span class="cnt"></span><span>소리 없이 자동 재생 · 눌러서 크게 보기</span><span class="rnav"><button type="button" data-d="-1" aria-label="이전">‹</button><button type="button" data-d="1" aria-label="다음">›</button></span></div>
   <div class="reels">
     <div class="reel"><video src="/video/cases/jidaeru.mp4" poster="/video/cases/jidaeru.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">사무실 정기청소</span><b>청소일기 · 동래구 사무실</b><i>월요일 출근 전, 조용히</i></div></div>
     <div class="reel"><video src="/video/cases/yongwon.mp4" poster="/video/cases/yongwon.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">상가 청소</span><b>청소일기 · 진해 용원동 매장</b><i>오픈 전 바닥부터 창틀까지</i></div></div>
     <div class="reel"><video src="/video/cases/bonghwang.mp4" poster="/video/cases/bonghwang.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">공사 후 청소</span><b>청소일기 · 김해 봉황동 상가</b><i>새로 단 변기가 벌써…</i></div></div>
     <div class="reel"><video src="/video/cases/beomil.mp4" poster="/video/cases/beomil.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">에어컨 세척</span><b>청소 퀴즈 · 범일동 매장</b><i>에어컨 커버 열었더니</i></div></div>
   </div><!--/reels-->
+  <div class="swipe">옆으로 넘겨보기 →</div>
 </div></section>
 
 
@@ -124,6 +125,7 @@
 <div class="mcall"><a href="tel:01071932246">📞 전화 상담</a><a class="k" href="https://open.kakao.com/o/sYf6Guvi">💬 오픈채팅</a></div>
 <script>
 (function(){var vs=document.querySelectorAll('.reel video');if(!vs.length)return;
+document.querySelectorAll('.reelhead').forEach(function(h){var r=h.parentNode.querySelector('.reels');if(!r)return;var c=h.querySelector('.cnt');if(c)c.textContent=r.querySelectorAll('.reel').length+'편';h.querySelectorAll('.rnav button').forEach(function(b){b.onclick=function(){r.scrollBy({left:+b.dataset.d*(r.querySelector('.reel').offsetWidth+12)*2,behavior:'smooth'})}})});
 var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){var v=x.target;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else if(!v.parentNode.classList.contains('big'))v.pause()})},{threshold:.35}):null;
 vs.forEach(function(v){if(io)io.observe(v);else{v.autoplay=true}});
 document.querySelectorAll('.reel').forEach(function(r){var x=document.createElement('button');x.className='rx';x.textContent='✕ 닫기';r.appendChild(x);r.addEventListener('click',function(e){var v=r.querySelector('video');if(r.classList.contains('big')&&e.target===v)return;if(r.classList.contains('big')){r.classList.remove('big');v.muted=true;v.controls=false}else{r.classList.add('big');v.muted=false;v.controls=true;v.currentTime=0;v.play()}})});

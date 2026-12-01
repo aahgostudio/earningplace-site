@@ -12,7 +12,7 @@
 <meta property="og:description" content="리츠종합클린이 직접 다녀온 현장. 상가·사무실·헬스장 준공청소, 입주·이사청소, 리모델링 후 청소 사례를 사진으로 확인하세요.">
 <meta property="og:url" content="https://earningplace.kr/ritz/cases/">
 <meta property="og:image" content="https://earningplace.kr/img/cases/public.jpg">
-<link rel="stylesheet" href="../../site.css">
+<link rel="stylesheet" href="../../site.css?v=1201c">
 <style>
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 .filters button{font:inherit;font-size:14px;font-weight:700;height:38px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--sub);cursor:pointer}
@@ -49,7 +49,7 @@
   <h2>직접 다녀온 현장</h2>
   <p class="lead">작업 전·후 사진 그대로 올립니다. 정기 관리 현장부터 보여드릴게요. 비슷한 공간이면 견적 문의 때 말씀해 주세요.</p>
 
-  <div class="reelhead"><b>▶ 현장 영상</b><span>소리 없이 자동으로 재생돼요 · 눌러서 크게 보기</span></div>
+  <div class="reelhead"><b>▶ 현장 영상</b><span class="cnt"></span><span>소리 없이 자동 재생 · 눌러서 크게 보기</span><span class="rnav"><button type="button" data-d="-1" aria-label="이전">‹</button><button type="button" data-d="1" aria-label="다음">›</button></span></div>
   <div class="reels">
     <div class="reel"><video src="/video/cases/jidaeru.mp4" poster="/video/cases/jidaeru.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">사무실 정기청소</span><b>청소일기 · 동래구 사무실</b><i>월요일 출근 전, 조용히</i></div></div>
     <div class="reel"><video src="/video/cases/yongwon.mp4" poster="/video/cases/yongwon.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">상가 청소</span><b>청소일기 · 진해 용원동 매장</b><i>오픈 전 바닥부터 창틀까지</i></div></div>
@@ -59,6 +59,7 @@
     <div class="reel"><video src="/video/cases/byeoksan.mp4" poster="/video/cases/byeoksan.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">리모델링 후</span><b>POV · 리모델링 끝난 새집</b><i>창틀을 내려다봤다</i></div></div>
     <div class="reel"><video src="/video/cases/haeundae47.mp4" poster="/video/cases/haeundae47.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">이사청소</span><b>47평, 짐 다 빠진 집</b><i>창틀 레일 열어보셨어요?</i></div></div>
   </div><!--/reels-->
+  <div class="swipe">옆으로 넘겨보기 →</div>
 
   <div class="filters" role="tablist">
     <button class="on" data-f="all">전체</button>
@@ -185,6 +186,7 @@ document.querySelectorAll('.filters button').forEach(function(b){b.onclick=funct
 </script>
 <script>
 (function(){var vs=document.querySelectorAll('.reel video');if(!vs.length)return;
+document.querySelectorAll('.reelhead').forEach(function(h){var r=h.parentNode.querySelector('.reels');if(!r)return;var c=h.querySelector('.cnt');if(c)c.textContent=r.querySelectorAll('.reel').length+'편';h.querySelectorAll('.rnav button').forEach(function(b){b.onclick=function(){r.scrollBy({left:+b.dataset.d*(r.querySelector('.reel').offsetWidth+12)*2,behavior:'smooth'})}})});
 var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){var v=x.target;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else if(!v.parentNode.classList.contains('big'))v.pause()})},{threshold:.35}):null;
 vs.forEach(function(v){if(io)io.observe(v);else{v.autoplay=true}});
 document.querySelectorAll('.reel').forEach(function(r){var x=document.createElement('button');x.className='rx';x.textContent='✕ 닫기';r.appendChild(x);r.addEventListener('click',function(e){var v=r.querySelector('video');if(r.classList.contains('big')&&e.target===v)return;if(r.classList.contains('big')){r.classList.remove('big');v.muted=true;v.controls=false}else{r.classList.add('big');v.muted=false;v.controls=true;v.currentTime=0;v.play()}})});
