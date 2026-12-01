@@ -194,3 +194,5 @@ footer .re{margin-top:18px;padding-top:14px;border-top:1px solid #ffffff1a}
 .chan{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .chan a{font-size:14px;font-weight:700;color:var(--ink,#1B2240);background:#fff;border:1px solid var(--line,#ddd);border-radius:99px;padding:8px 14px;text-decoration:none}
 .chan a:hover{border-color:#1B2240}
+
+@media(max-width:820px){.hcases.mv a:nth-child(n+4){display:none}}

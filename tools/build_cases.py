@@ -34,6 +34,17 @@ rz = R/'ritz/index.html'; rt = rz.read_text(encoding='utf-8')
 rt = re.sub(r'(<div class="hcases">\n).*?(  </div><!--/hcases-->)', lambda m: m.group(1)+''.join(hcard(c) for c in cases[:3])+m.group(2), rt, flags=re.S)
 rt = fill_reels(rt, 4)
 rz.write_text(rt, encoding='utf-8')
+
+# /ritz 입주·이사·리모델링 칸 (t에 move)
+MV=[c for c in cases if 'move' in c['t']]
+MVV=set(c.get('video') for c in MV if c.get('video'))
+def hcard_mv(c):
+    return (f'    <a class="hcase" href="/ritz/cases/?f=move"><img src="/img/cases/{c["img"]}.jpg" alt="{e(c["title"])}" loading="lazy">'
+            f'<div><span class="tag" style="--cl:var(--ritz-l);--c:var(--ritz)">{e(c["tag"])}</span><h3>{e(c["title"])}</h3></div></a>\n')
+rt = rz.read_text(encoding='utf-8')
+rt = re.sub(r'(<div class="hcases mv">\n).*?(  </div><!--/hcases-mv-->)', lambda m: m.group(1)+''.join(hcard_mv(c) for c in MV[:6])+m.group(2), rt, flags=re.S)
+rt = re.sub(r'(<div class="reels mv">\n).*?(  </div><!--/reels-mv-->)', lambda m: m.group(1)+''.join(reel(v) for v in V if v['id'] in MVV)+m.group(2), rt, flags=re.S)
+rz.write_text(rt, encoding='utf-8')
 today = datetime.date.today().isoformat()
 sm = R/'sitemap.xml'; x = sm.read_text(encoding='utf-8')
 x = re.sub(r'(<loc>https://earningplace.kr/ritz/cases/</loc><lastmod>)[^<]+', r'\g<1>'+today, x)
