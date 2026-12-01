@@ -24,6 +24,7 @@
 .case .ph{position:relative;aspect-ratio:2/1;background:var(--line);overflow:hidden}
 .case .ph img{width:100%;height:100%;object-fit:cover}
 .case .ph span{position:absolute;top:10px;font-size:11px;font-weight:800;padding:3px 9px;border-radius:99px;color:#fff}
+.case .ph .vb{right:10px;left:auto!important;background:#E11D48!important}
 .case .ph .b1{left:10px;background:#1B1F2Acc}.case .ph .b2{left:calc(50% + 10px);background:#F68B1F}
 .morebox{margin-top:26px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
 .morebox p{color:var(--sub);font-size:15px}
@@ -48,11 +49,20 @@
   <h2>직접 다녀온 현장</h2>
   <p class="lead">작업 전·후 사진 그대로 올립니다. 정기 관리 현장부터 보여드릴게요. 비슷한 공간이면 견적 문의 때 말씀해 주세요.</p>
 
+  <div class="reelhead"><b>▶ 현장 영상</b><span>소리 없이 자동으로 재생돼요 · 눌러서 크게 보기</span></div>
+  <div class="reels">
+    <div class="reel"><video src="/video/cases/jidaeru.mp4" poster="/video/cases/jidaeru.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">사무실 정기청소</span><b>청소일기 · 동래구 사무실</b><i>월요일 출근 전, 조용히</i></div></div>
+    <div class="reel"><video src="/video/cases/yongwon.mp4" poster="/video/cases/yongwon.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">상가 청소</span><b>청소일기 · 진해 용원동 매장</b><i>오픈 전 바닥부터 창틀까지</i></div></div>
+    <div class="reel"><video src="/video/cases/bonghwang.mp4" poster="/video/cases/bonghwang.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">공사 후 청소</span><b>청소일기 · 김해 봉황동 상가</b><i>새로 단 변기가 벌써…</i></div></div>
+    <div class="reel"><video src="/video/cases/beomil.mp4" poster="/video/cases/beomil.jpg" muted loop playsinline preload="metadata"></video><span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">에어컨 세척</span><b>청소 퀴즈 · 범일동 매장</b><i>에어컨 커버 열었더니</i></div></div>
+  </div><!--/reels-->
+
   <div class="filters" role="tablist">
     <button class="on" data-f="all">전체</button>
     <button data-f="regular">정기 관리</button>
     <button data-f="biz">상가·사무실</button>
     <button data-f="floor">바닥·공사 후</button>
+    <button data-f="special">특수</button>
   </div>
 
   <div class="cases">
@@ -71,11 +81,18 @@
       <span class="more">작업 보기 →</span></div>
     </a>
     <a class="case" data-t="regular biz" href="https://www.instagram.com/ritzcleanworks" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/jidaeru.jpg" alt="월요일 출근 전, 조용히 끝내는 정기청소" loading="lazy"></div>
+      <div class="ph"><img src="/img/cases/jidaeru.jpg" alt="월요일 출근 전, 조용히 끝내는 정기청소" loading="lazy"><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">사무실 정기청소</span><span class="area">동래구 · 사무실</span></div>
       <h3>월요일 출근 전, 조용히 끝내는 정기청소</h3>
       <p>일요일 아침 방문. 바닥 밀고, 화장실은 변기 안쪽과 소변기 배수구까지.</p>
       <span class="more">영상 보기 →</span></div>
+    </a>
+    <a class="case" data-t="biz" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yongwon.jpg" alt="인테리어 끝난 매장, 오픈 준비 끝" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+      <div class="bd"><div class="meta"><span class="tag">상가 청소</span><span class="area">창원 진해구 용원동 · 상가 15평</span></div>
+      <h3>인테리어 끝난 매장, 오픈 준비 끝</h3>
+      <p>하얀 먼지 앉은 바닥과 창틀 레일 흙먼지, 실링팬·시스템에어컨까지 정리했어요.</p>
+      <span class="more">작업 보기 →</span></div>
     </a>
     <a class="case" data-t="biz" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
       <div class="ph"><img src="/img/cases/gwandong.jpg" alt="아침 9시부터 정오까지, 10평 상가 하루 기록" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
@@ -85,10 +102,24 @@
       <span class="more">작업 보기 →</span></div>
     </a>
     <a class="case" data-t="biz floor" href="https://blog.naver.com/landys_earningplace/224446629410" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/bonghwang.jpg" alt="공사 끝난 상가, 손님 맞을 준비 끝" loading="lazy"></div>
+      <div class="ph"><img src="/img/cases/bonghwang.jpg" alt="공사 끝난 상가, 손님 맞을 준비 끝" loading="lazy"><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">공사 후 청소</span><span class="area">김해 봉황동 · 2층 상가</span></div>
       <h3>공사 끝난 상가, 손님 맞을 준비 끝</h3>
       <p>유리창·창틀, 1층 외부 시트지 제거, 1·2층 바닥과 화장실 공사 분진까지.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="biz" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/beomil.jpg" alt="주방 있는 매장, 아침부터 저녁까지 하루 청소" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+      <div class="bd"><div class="meta"><span class="tag">매장 청소</span><span class="area">부산 동구 범일동 · 상가 매장</span></div>
+      <h3>주방 있는 매장, 아침부터 저녁까지 하루 청소</h3>
+      <p>수납장·싱크대 하부장 속, 냉장고, 에어컨 분해 세척, 바닥 장비 세척과 계단까지.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="biz special" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/pigeon.jpg" alt="비둘기 흔적 뒤덮인 실외기, 원래 색으로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+      <div class="bd"><div class="meta"><span class="tag">실외기 특수청소</span><span class="area">부산진구 양정동 · 건물 실외기</span></div>
+      <h3>비둘기 흔적 뒤덮인 실외기, 원래 색으로</h3>
+      <p>실외기 윗면·측면과 받침대 주변의 배설물·둥지 흔적을 정리했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
   </div>
@@ -119,6 +150,14 @@ document.querySelectorAll('.filters button').forEach(function(b){b.onclick=funct
   document.querySelectorAll('.filters button').forEach(function(x){x.classList.toggle('on',x===b)});
   var f=b.dataset.f;document.querySelectorAll('.case').forEach(function(c){c.classList.toggle('hide',f!=='all'&&c.dataset.t.split(' ').indexOf(f)<0)});
 }});
+</script>
+<script>
+(function(){var vs=document.querySelectorAll('.reel video');if(!vs.length)return;
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){var v=x.target;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else if(!v.parentNode.classList.contains('big'))v.pause()})},{threshold:.35}):null;
+vs.forEach(function(v){if(io)io.observe(v);else{v.autoplay=true}});
+document.querySelectorAll('.reel').forEach(function(r){var x=document.createElement('button');x.className='rx';x.textContent='✕ 닫기';r.appendChild(x);r.addEventListener('click',function(e){var v=r.querySelector('video');if(r.classList.contains('big')&&e.target===v)return;if(r.classList.contains('big')){r.classList.remove('big');v.muted=true;v.controls=false}else{r.classList.add('big');v.muted=false;v.controls=true;v.currentTime=0;v.play()}})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var b=document.querySelector('.reel.big');if(b)b.click()}});
+})();
 </script>
 </body>
 </html>

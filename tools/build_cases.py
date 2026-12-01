@@ -7,21 +7,31 @@ cases = json.loads((R/'ritz/cases/cases.json').read_text(encoding='utf-8'))
 e = html.escape
 def card(c):
     b = '<span class="b1">Before</span><span class="b2">After</span>' if c.get('badges') else ''
+    if c.get('video'): b += '<span class="vb">▶ 영상 있음</span>'
     return (f'    <a class="case" data-t="{" ".join(c["t"])}" href="{e(c["href"])}" target="_blank" rel="noopener">\n'
             f'      <div class="ph"><img src="/img/cases/{c["img"]}.jpg" alt="{e(c["title"])}" loading="lazy">{b}</div>\n'
             f'      <div class="bd"><div class="meta"><span class="tag">{e(c["tag"])}</span><span class="area">{e(c["area"])}</span></div>\n'
             f'      <h3>{e(c["title"])}</h3>\n      <p>{e(c["desc"])}</p>\n      <span class="more">{e(c.get("more","작업 보기 →"))}</span></div>\n    </a>\n')
+V = json.loads((R/'ritz/cases/videos.json').read_text(encoding='utf-8'))
+def reel(v):
+    return (f'    <div class="reel"><video src="/video/cases/{v["id"]}.mp4" poster="/video/cases/{v["id"]}.jpg" muted loop playsinline preload="metadata"></video>'
+            f'<span class="live">▶ 현장 영상</span><div class="rc"><span class="tag">{e(v["tag"])}</span><b>{e(v["title"])}</b><i>{e(v["note"])}</i></div></div>\n')
+def fill_reels(t):
+    return re.sub(r'(<div class="reels">\n).*?(  </div><!--/reels-->)', lambda m: m.group(1)+''.join(reel(v) for v in V)+m.group(2), t, flags=re.S)
 def hcard(c):
     return (f'    <a class="hcase" href="/ritz/cases/"><img src="/img/cases/{c["img"]}.jpg" alt="{e(c["title"])}">'
             f'<div><span class="tag" style="--cl:var(--ritz-l);--c:var(--ritz)">{e(c["tag"])}</span><h3>{e(c["title"])}</h3></div></a>\n')
 p = R/'ritz/cases/index.html'; s = p.read_text(encoding='utf-8')
 s = re.sub(r'(<div class="cases">\n).*?(  </div>\n  <div class="morebox">)', lambda m: m.group(1)+''.join(card(c) for c in cases)+m.group(2), s, flags=re.S)
+s = fill_reels(s)
 p.write_text(s, encoding='utf-8')
 h = R/'index.html'; t = h.read_text(encoding='utf-8')
-t = re.sub(r'(<div class="hcases">\n).*?(  </div>\n</div></section>)', lambda m: m.group(1)+''.join(hcard(c) for c in cases[:3])+m.group(2), t, flags=re.S)
+t = re.sub(r'(<div class="hcases">\n).*?(  </div><!--/hcases-->)', lambda m: m.group(1)+''.join(hcard(c) for c in cases[:3])+m.group(2), t, flags=re.S)
+t = fill_reels(t)
 h.write_text(t, encoding='utf-8')
 rz = R/'ritz/index.html'; rt = rz.read_text(encoding='utf-8')
-rt = re.sub(r'(<div class="hcases">\n).*?(  </div>\n</div></section>)', lambda m: m.group(1)+''.join(hcard(c) for c in cases[:3])+m.group(2), rt, flags=re.S)
+rt = re.sub(r'(<div class="hcases">\n).*?(  </div><!--/hcases-->)', lambda m: m.group(1)+''.join(hcard(c) for c in cases[:3])+m.group(2), rt, flags=re.S)
+rt = fill_reels(rt)
 rz.write_text(rt, encoding='utf-8')
 today = datetime.date.today().isoformat()
 sm = R/'sitemap.xml'; x = sm.read_text(encoding='utf-8')
