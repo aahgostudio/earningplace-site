@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>작업 사례 | 리츠종합클린</title>
+<meta name="description" content="리츠종합클린이 직접 다녀온 현장. 상가·사무실·헬스장 준공청소, 입주·이사청소, 리모델링 후 청소 사례를 사진으로 확인하세요.">
+<link rel="stylesheet" href="../../site.css">
+<style>
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.filters button{font:inherit;font-size:14px;font-weight:700;height:38px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--sub);cursor:pointer}
+.filters button.on{background:var(--ritz);border-color:var(--ritz);color:#fff}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+@media(max-width:900px){.cases{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.cases{grid-template-columns:1fr}}
+.case{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.case .ph{position:relative;aspect-ratio:2/1;background:var(--line);overflow:hidden}
+.case .ph img{width:100%;height:100%;object-fit:cover}
+.case .ph span{position:absolute;top:10px;font-size:11px;font-weight:800;padding:3px 9px;border-radius:99px;color:#fff}
+.case .ph .b1{left:10px;background:#1B1F2Acc}.case .ph .b2{left:calc(50% + 10px);background:#F68B1F}
+.morebox{margin-top:26px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.morebox p{color:var(--sub);font-size:15px}
+.case .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.case .meta{display:flex;gap:6px;flex-wrap:wrap}
+.case .meta .tag{--cl:var(--ritz-l);--c:var(--ritz)}
+.case .meta .area{font-size:12px;color:var(--sub);font-weight:600;align-self:center}
+.case h3{font-size:17px;font-weight:800;line-height:1.35}
+.case p{font-size:14px;color:var(--sub)}
+.case .more{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--ritz)}
+.case.hide{display:none}
+</style>
+</head>
+<body class="t-ritz has-mcall">
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/ritz/"><i style="background:var(--ritz);color:#F68B1F">R</i>RITZ CLEAN</a>
+  <nav><a class="m" href="/ritz/">정기 건물관리</a><a class="m" href="#contact">문의</a></nav>
+</div></header>
+
+<section class="sec" style="padding-top:40px"><div class="wrap">
+  <div class="eyebrow">CASES</div>
+  <h2>직접 다녀온 현장</h2>
+  <p class="lead">작업 전·후 사진 그대로 올립니다. 정기 관리 현장부터 보여드릴게요. 비슷한 공간이면 견적 문의 때 말씀해 주세요.</p>
+
+  <div class="filters" role="tablist">
+    <button class="on" data-f="all">전체</button>
+    <button data-f="regular">정기 관리</button>
+    <button data-f="biz">상가·사무실</button>
+    <button data-f="floor">바닥·공사 후</button>
+  </div>
+
+  <div class="cases">
+    <a class="case" data-t="floor biz" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/public.jpg" alt="300평 강당부터 계단까지, 이틀 만에 새 바닥처럼" loading="lazy"></div>
+      <div class="bd"><div class="meta"><span class="tag">바닥 미싱·코팅</span><span class="area">부산 공공기관 · 약 300평</span></div>
+      <h3>300평 강당부터 계단까지, 이틀 만에 새 바닥처럼</h3>
+      <p>데코타일·에폭시 바닥을 기계로 세척하고 코팅. 깊게 스민 계단 얼룩까지 걷어냈어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="regular" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jaesong.jpg" alt="계단참 하얀 얼룩, 광이 살아나게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+      <div class="bd"><div class="meta"><span class="tag">계단 정기청소</span><span class="area">해운대구 재송동 · 건물 공용 계단</span></div>
+      <h3>계단참 하얀 얼룩, 광이 살아나게</h3>
+      <p>계단은 위에서부터 한 칸씩 모서리까지. 계단참 바닥은 얼룩을 걷어내고 광을 살렸어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="regular biz" href="https://www.instagram.com/ritzcleanworks" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jidaeru.jpg" alt="월요일 출근 전, 조용히 끝내는 정기청소" loading="lazy"></div>
+      <div class="bd"><div class="meta"><span class="tag">사무실 정기청소</span><span class="area">동래구 · 사무실</span></div>
+      <h3>월요일 출근 전, 조용히 끝내는 정기청소</h3>
+      <p>일요일 아침 방문. 바닥 밀고, 화장실은 변기 안쪽과 소변기 배수구까지.</p>
+      <span class="more">영상 보기 →</span></div>
+    </a>
+    <a class="case" data-t="biz" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/gwandong.jpg" alt="아침 9시부터 정오까지, 10평 상가 하루 기록" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+      <div class="bd"><div class="meta"><span class="tag">상가 청소</span><span class="area">김해 관동동 · 1층 상가 10평</span></div>
+      <h3>아침 9시부터 정오까지, 10평 상가 하루 기록</h3>
+      <p>얼룩 번진 화장실 타일 바닥과 벽면, 홀 바닥까지 장비로 세척했어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="biz floor" href="https://blog.naver.com/landys_earningplace/224446629410" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/bonghwang.jpg" alt="공사 끝난 상가, 손님 맞을 준비 끝" loading="lazy"></div>
+      <div class="bd"><div class="meta"><span class="tag">공사 후 청소</span><span class="area">김해 봉황동 · 2층 상가</span></div>
+      <h3>공사 끝난 상가, 손님 맞을 준비 끝</h3>
+      <p>유리창·창틀, 1층 외부 시트지 제거, 1·2층 바닥과 화장실 공사 분진까지.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+  </div>
+  <div class="morebox"><p>더 많은 현장은 블로그에 계속 올리고 있어요.</p><a class="btn ghost" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">블로그에서 더 보기 →</a></div>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+  <div>
+    <h2>비슷한 공간이라면, 사진 한 장이면 돼요</h2>
+    <p class="lead">매일 07:00~22:00 상담 · 부산 · 울산 · 창원·마산 · 김해 · 양산</p>
+    <div class="cta">
+      <a class="btn ritz" href="tel:01071932246">📞 010-7193-2246</a>
+      <a class="btn kakao" href="https://open.kakao.com/o/sYf6Guvi" target="_blank" rel="noopener">💬 오픈채팅</a>
+      <a class="btn ghost" href="/ritz/">정기 건물관리 보기</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <b>리츠종합클린</b> · 어닝플레이스
+  <div class="row"><span>대표 권성환</span><span>사업자등록번호 680-21-01834</span><span>부산 수영구 연수로 367, 1층 101호</span></div>
+  <div class="row"><span>010-7193-2246</span><span>earningplace.biz@gmail.com</span></div>
+</div></footer>
+
+<div class="mcall"><a href="tel:01071932246">📞 전화 견적</a><a class="k" href="https://open.kakao.com/o/sYf6Guvi">💬 오픈채팅</a></div>
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){b.onclick=function(){
+  document.querySelectorAll('.filters button').forEach(function(x){x.classList.toggle('on',x===b)});
+  var f=b.dataset.f;document.querySelectorAll('.case').forEach(function(c){c.classList.toggle('hide',f!=='all'&&c.dataset.t.split(' ').indexOf(f)<0)});
+}});
+</script>
+</body>
+</html>
