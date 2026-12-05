@@ -4,52 +4,55 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>매물 안내 | 리츠부동산</title>
-<meta name="description" content="리츠부동산이 직접 보고 찍은 실매물. 부산 수영구·부산진구·연제구 원룸·아파트·상가 매물 안내.">
+<meta name="description" content="리츠부동산이 직접 보고 찍은 실매물. 부산 아파트·원룸·투룸·오피스텔·상가 매물 안내.">
 <link rel="canonical" href="https://earningplace.kr/budongsan/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="리츠부동산">
 <meta property="og:title" content="매물 안내 | 리츠부동산"><meta property="og:url" content="https://earningplace.kr/budongsan/">
 <meta property="og:image" content="https://earningplace.kr/img/re/2611-아002.jpg">
 <link rel="stylesheet" href="../site.css?v=1201e">
 <style>
-.hero2{background:var(--re);color:#fff;padding:40px 0 30px}.hero2 small{opacity:.7;letter-spacing:.15em;font-size:12px;font-weight:700}.hero2 h1{font-size:28px;line-height:1.35;margin:6px 0 8px}.hero2 p{opacity:.85;font-size:14.5px}
-.chips{display:flex;gap:8px;margin:20px 0 6px;overflow:auto}.chips button{font:inherit;background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:99px;font-size:13.5px;font-weight:700;white-space:nowrap;color:var(--sub);cursor:pointer}.chips button.on{background:var(--re);color:#fff;border-color:var(--re)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:14px 0 26px}@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.grid{grid-template-columns:1fr}}
-.rc{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}.ph{position:relative;aspect-ratio:4/3;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover}
-.k{position:absolute;left:10px;top:10px;background:var(--re);color:#fff;font-size:12px;padding:3px 9px;border-radius:6px}
-.bd{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}.pr{font-size:20px;font-weight:800;color:var(--re)}.bd h3{font-size:15px;margin:2px 0 8px;line-height:1.4}
-details{font-size:13px;color:var(--sub);margin-bottom:12px}summary{cursor:pointer;font-weight:700;color:var(--re)}details ul{list-style:none;margin-top:8px;border-top:1px solid var(--line)}details li{display:flex;gap:10px;padding:5px 0;border-bottom:1px dashed var(--line)}details li span{min-width:64px;color:var(--ink);font-weight:600}
-.ask{margin-top:auto;display:block;text-align:center;background:var(--re-l);color:var(--re);font-weight:700;padding:11px;border-radius:10px;font-size:14px}
+body{background:var(--paper)}
+.top{background:var(--re);color:#fff;padding:20px 0 26px}.top .br{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;letter-spacing:.04em}.top .br i{width:28px;height:28px;border-radius:8px;background:#fff;color:var(--re);display:grid;place-items:center;font-style:normal}
+.top h1{font-size:26px;line-height:1.35;margin:22px 0 6px}.top p{font-size:13.5px;opacity:.85}
+.st{display:flex;gap:8px;margin-top:16px;max-width:520px}.st div{flex:1;background:rgba(255,255,255,.12);border-radius:12px;padding:10px;text-align:center;font-size:11.5px}.st b{display:block;font-size:19px;color:var(--gold)}
+.chips{display:flex;gap:8px;padding:16px 0 4px;overflow:auto;scrollbar-width:none}.chips button{font:inherit;background:#fff;border:1px solid var(--line);padding:7px 13px;border-radius:99px;font-size:13px;font-weight:700;white-space:nowrap;color:var(--sub);cursor:pointer}.chips button.on{background:var(--re);color:#fff;border-color:var(--re)}
+.sec2{padding:14px 0 6px}.sh{display:flex;justify-content:space-between;align-items:baseline}.sh h2{font-size:17px}.sh i{font-style:normal;color:var(--re)}.sh a{font-size:13px;color:var(--re);font-weight:700}
+.row{display:flex;gap:10px;overflow:auto;padding:10px 0 6px;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+.c{flex:0 0 46%;max-width:240px;font:inherit;text-align:left;cursor:pointer;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);padding:0 0 10px;color:inherit}.ph{position:relative;aspect-ratio:1}.ph img{width:100%;height:100%;object-fit:cover}.ph b{position:absolute;left:8px;top:8px;background:var(--re);color:#fff;font-size:11px;padding:2px 7px;border-radius:5px}
+.pr{font-size:16px;font-weight:800;color:var(--re);padding:8px 10px 0}.t{font-size:13px;font-weight:700;padding:1px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.s{font-size:11.5px;color:var(--sub);padding:0 10px}
+.filtered .row{flex-wrap:wrap}.filtered .c{flex:0 0 calc(50% - 5px)}@media(min-width:700px){.filtered .c{flex:0 0 calc(25% - 8px)}}
+.blog{margin:18px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;justify-content:space-between;align-items:center;font-size:13.5px}.blog b{color:var(--re)}
+.office{margin:6px 0 40px;font-size:11.5px;color:var(--sub);line-height:1.7}
 .mcall a{background:var(--re)!important}.mcall a.k{background:#fff!important;color:var(--re)!important;flex:0 0 110px}
-.empty{display:none;text-align:center;color:var(--sub);padding:30px 0}
-.office{background:var(--re-l);border-radius:16px;padding:18px;font-size:13px;color:var(--sub);line-height:1.75;margin-bottom:40px}.office b{color:var(--ink)}
+.dim{position:fixed;inset:0;background:rgba(20,10,40,.5);z-index:50;display:none;align-items:flex-end;justify-content:center}.dim.on{display:flex}
+.sheet{background:#fff;width:100%;max-width:560px;max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;padding:0 0 18px}.sheet img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sheet .in{padding:14px 18px}.sheet .p{font-size:21px;font-weight:800;color:var(--re)}.sheet h3{font-size:15.5px;margin:2px 0 10px}.sheet ul{list-style:none;border-top:1px solid var(--line);font-size:13.5px}.sheet li{display:flex;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}.sheet li span{min-width:70px;font-weight:700}
+.sheet .go{display:block;margin:14px 18px 0;background:var(--re);color:#fff;text-align:center;padding:14px;border-radius:12px;font-weight:800}.sheet .x{position:sticky;top:0;float:right;margin:10px;background:#fff;border:0;border-radius:99px;width:34px;height:34px;font-size:18px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 </style>
 </head>
 <body class="has-mcall">
-<header class="nav"><div class="wrap">
-  <a class="brand" href="/"><i style="background:var(--re);color:#fff">R</i>RITZ REAL ESTATE</a>
-  <nav><a class="m" href="https://blog.naver.com/ritzbudongsan" target="_blank" rel="noopener">블로그</a><a class="m" href="tel:01071932246">문의</a></nav>
-</div></header>
-<section class="hero2"><div class="wrap"><small>RITZ REAL ESTATE</small><h1>리츠부동산<br>직접 보고 찍은 매물</h1><p>실매물만, 직접 찍은 사진으로 안내해요. 보증보험 가입 · 수수료 카드 결제 가능.</p></div></section>
-<div class="wrap">
-<div class="chips"><button class="on" data-f="all">전체 3</button><button data-f="room">원룸·투룸</button><button data-f="apt">아파트</button><button data-f="biz">상가·사무실</button></div>
-<div class="grid"><article class="rc" data-c="apt"><div class="ph"><img src="/img/re/2611-아002.jpg" alt="망미동 삼성아파트 · 긴 베란다 트인 전망 쓰리룸" loading="lazy"><b class="k">매매</b></div>
-<div class="bd"><div class="pr">매매 2억 6,000만</div><h3>망미동 삼성아파트 · 긴 베란다 트인 전망 쓰리룸</h3>
-<details><summary>매물 정보 보기</summary><ul><li><span>소재지</span>부산 수영구 망미동</li><li><span>종류</span>아파트 (공동주택)</li><li><span>면적</span>전용 85㎡</li><li><span>층</span>6층 / 총 15층</li><li><span>방·욕실</span>방 3 · 욕실 1</li><li><span>방향</span>동향 (안방 기준)</li><li><span>관리비</span>월 15만 원 (정액, 공용·기타)</li><li><span>주차</span>가능</li><li><span>입주</span>즉시</li><li><span>사용승인</span>1991.11.28</li><li><span>매물번호</span>2611-아002</li><li><span>거래형태</span>매매</li></ul></details>
-<a class="ask" href="tel:01071932246">📞 이 매물 문의 (2611-아002)</a></div></article><article class="rc" data-c="room"><div class="ph"><img src="/img/re/2611-빌003.jpg" alt="전포동 거실 분리형 원룸 · 보증금 조절 가능" loading="lazy"><b class="k">월세</b></div>
-<div class="bd"><div class="pr">8,000 / 월 5만</div><h3>전포동 거실 분리형 원룸 · 보증금 조절 가능</h3>
-<details><summary>매물 정보 보기</summary><ul><li><span>소재지</span>부산 부산진구 전포동</li><li><span>종류</span>빌라 (공동주택)</li><li><span>면적</span>전용 23㎡</li><li><span>층</span>2층 / 총 7층</li><li><span>방·욕실</span>방 1 · 욕실 1 (분리형)</li><li><span>방향</span>서향 (거실 기준)</li><li><span>관리비</span>월 5만 원 (정액, 공용·수도·인터넷·TV)</li><li><span>주차</span>가능</li><li><span>입주</span>2026.12.22 (협의)</li><li><span>사용승인</span>2012.03.01</li><li><span>참고</span>보증금 8,000~500만 원 조절 가능</li><li><span>매물번호</span>2611-빌003</li><li><span>거래형태</span>월세</li></ul></details>
-<a class="ask" href="tel:01071932246">📞 이 매물 문의 (2611-빌003)</a></div></article><article class="rc" data-c="room"><div class="ph"><img src="/img/re/2611-원005.jpg" alt="연산동 시청역 3분 · 주방 분리형 원룸" loading="lazy"><b class="k">월세</b></div>
-<div class="bd"><div class="pr">500 / 월 37만</div><h3>연산동 시청역 3분 · 주방 분리형 원룸</h3>
-<details><summary>매물 정보 보기</summary><ul><li><span>소재지</span>부산 연제구 연산동</li><li><span>종류</span>원룸 (공동주택)</li><li><span>면적</span>전용 17㎡</li><li><span>층</span>3층 / 총 6층</li><li><span>방·욕실</span>방 1 · 욕실 1 (주방 분리형)</li><li><span>방향</span>남서향 (거실 기준)</li><li><span>관리비</span>월세에 포함</li><li><span>주차</span>가능</li><li><span>엘리베이터</span>없음</li><li><span>입주</span>즉시</li><li><span>사용승인</span>2012.02.03</li><li><span>참고</span>1,000 / 월 32만도 가능</li><li><span>매물번호</span>2611-원005</li><li><span>거래형태</span>월세</li></ul></details>
-<a class="ask" href="tel:01071932246">📞 이 매물 문의 (2611-원005)</a></div></article></div>
-<p class="empty">지금 올라온 매물이 없어요. 전화로 문의 주시면 바로 찾아드려요.</p>
+<div class="top"><div class="wrap"><a class="br" href="/"><i>R</i>RITZ REAL ESTATE</a><h1>리츠부동산<br>직접 보고 찍은 매물</h1><p>실매물만 · 보증보험 2억 가입 · 수수료 카드 결제</p>
+<div class="st"><div><b>3</b>진행 매물</div><div><b>3</b>지역</div><div><b>2</b>즉시 입주</div></div></div></div>
+<div class="wrap" id="list">
+<div class="chips"><button class="on" data-f="all">전체 3</button><button data-f="apt">아파트 1</button><button data-f="room">원룸·투룸 2</button></div>
+<section class="sec2" data-c="apt"><div class="sh"><h2>아파트 <i>1</i></h2><a href="#" data-f="apt">전체 →</a></div><div class="row"><button class="c" data-no="2611-아002"><div class="ph"><img src="/img/re/2611-아002.jpg" alt="망미동 삼성아파트 · 긴 베란다 트인 전망 쓰리룸" loading="lazy"><b>매매</b></div><div class="pr">2억 6,000</div><div class="t">망미동 삼성아파트</div><div class="s">85㎡ · 6층 · 방3</div></button></div></section><section class="sec2" data-c="room"><div class="sh"><h2>원룸·투룸 <i>2</i></h2><a href="#" data-f="room">전체 →</a></div><div class="row"><button class="c" data-no="2611-빌003"><div class="ph"><img src="/img/re/2611-빌003.jpg" alt="전포동 거실 분리형 원룸 · 보증금 조절 가능" loading="lazy"><b>월세</b></div><div class="pr">8,000/5</div><div class="t">전포동 분리형 원룸</div><div class="s">23㎡ · 2층</div></button><button class="c" data-no="2611-원005"><div class="ph"><img src="/img/re/2611-원005.jpg" alt="연산동 시청역 3분 · 주방 분리형 원룸" loading="lazy"><b>월세</b></div><div class="pr">500/37</div><div class="t">연산동 시청역 3분</div><div class="s">17㎡ · 3층</div></button></div></section>
+<a class="blog" href="https://blog.naver.com/ritzbudongsan" target="_blank" rel="noopener"><span>📝 매물 이야기·동네 정보는 <b>블로그</b>에서</span><b>보러가기 →</b></a>
 <div class="office"><b>리츠부동산공인중개사사무소</b> · 대표 공인중개사 권성환<br>등록번호 제26500-2026-00014호 · 부산광역시 수영구 연수로 367 · 010-7193-2246<br>※ 어닝플레이스와 별도 사업자로 운영됩니다. 매물은 계약 완료 시 바로 내립니다.</div>
 </div>
 <div class="mcall"><a href="tel:01071932246">📞 매물 문의</a><a class="k" href="https://blog.naver.com/ritzbudongsan">📝 블로그</a></div>
+<div class="dim" id="dim"><div class="sheet" id="sheet"></div></div>
 <script>
-document.querySelectorAll('.chips button').forEach(function(b){b.onclick=function(){
-document.querySelectorAll('.chips button').forEach(function(x){x.classList.toggle('on',x===b)});var f=b.dataset.f,n=0;
-document.querySelectorAll('.rc').forEach(function(c){var s=f==='all'||c.dataset.c===f;c.style.display=s?'':'none';if(s)n++});
-document.querySelector('.empty').style.display=n?'none':'block'}});
+var D={"2611-아002": {"k": "매매", "price": "매매 2억 6,000만", "title": "망미동 삼성아파트 · 긴 베란다 트인 전망 쓰리룸", "rows": [["소재지", "부산 수영구 망미동"], ["종류", "아파트 (공동주택)"], ["면적", "전용 85㎡"], ["층", "6층 / 총 15층"], ["방·욕실", "방 3 · 욕실 1"], ["방향", "동향 (안방 기준)"], ["관리비", "월 15만 원 (정액, 공용·기타)"], ["주차", "가능"], ["입주", "즉시"], ["사용승인", "1991.11.28"]]}, "2611-빌003": {"k": "월세", "price": "8,000 / 월 5만", "title": "전포동 거실 분리형 원룸 · 보증금 조절 가능", "rows": [["소재지", "부산 부산진구 전포동"], ["종류", "빌라 (공동주택)"], ["면적", "전용 23㎡"], ["층", "2층 / 총 7층"], ["방·욕실", "방 1 · 욕실 1 (분리형)"], ["방향", "서향 (거실 기준)"], ["관리비", "월 5만 원 (정액, 공용·수도·인터넷·TV)"], ["주차", "가능"], ["입주", "2026.12.22 (협의)"], ["사용승인", "2012.03.01"], ["참고", "보증금 8,000~500만 원 조절 가능"]]}, "2611-원005": {"k": "월세", "price": "500 / 월 37만", "title": "연산동 시청역 3분 · 주방 분리형 원룸", "rows": [["소재지", "부산 연제구 연산동"], ["종류", "원룸 (공동주택)"], ["면적", "전용 17㎡"], ["층", "3층 / 총 6층"], ["방·욕실", "방 1 · 욕실 1 (주방 분리형)"], ["방향", "남서향 (거실 기준)"], ["관리비", "월세에 포함"], ["주차", "가능"], ["엘리베이터", "없음"], ["입주", "즉시"], ["사용승인", "2012.02.03"], ["참고", "1,000 / 월 32만도 가능"]]}};
+function f(k){var w=document.getElementById('list');w.classList.toggle('filtered',k!=='all');
+document.querySelectorAll('.chips button').forEach(function(b){b.classList.toggle('on',b.dataset.f===k)});
+document.querySelectorAll('.sec2').forEach(function(s){s.style.display=(k==='all'||s.dataset.c===k)?'':'none'});}
+document.querySelectorAll('[data-f]').forEach(function(b){b.onclick=function(ev){ev.preventDefault();f(b.dataset.f);window.scrollTo({top:document.getElementById('list').offsetTop-10,behavior:'smooth'})}});
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+document.querySelectorAll('.c').forEach(function(c){c.onclick=function(){var no=c.dataset.no,x=D[no];
+var r=x.rows.map(function(a){return'<li><span>'+esc(a[0])+'</span>'+esc(a[1])+'</li>'}).join('');
+document.getElementById('sheet').innerHTML='<button class="x" aria-label="닫기">×</button><img src="/img/re/'+no+'.jpg" alt=""><div class="in"><div class="p">'+esc(x.price)+'</div><h3>'+esc(x.title)+'</h3><ul>'+r+'<li><span>거래형태</span>'+esc(x.k)+'</li><li><span>매물번호</span>'+no+'</li></ul></div><a class="go" href="tel:01071932246">📞 이 매물 문의 ('+no+')</a>';
+document.getElementById('dim').classList.add('on');document.querySelector('.sheet .x').onclick=cl;}});
+function cl(){document.getElementById('dim').classList.remove('on')}
+document.getElementById('dim').onclick=function(e){if(e.target.id==='dim')cl()};
 </script>
 </body></html>
