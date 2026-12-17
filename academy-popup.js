@@ -1,7 +1,7 @@
 /* 리츠 아카데미 창업반 1기 모집 팝업 — /ritz 페이지용
    끄려면: 아래 END 날짜를 지난 날로 바꾸거나 페이지에서 이 스크립트 줄을 빼면 됨 */
 (function () {
-  var END = '2027-01-09';               // 이 날짜가 지나면 자동으로 안 뜸
+  var END = '2027-01-05';               // 모집 마감일 — 지나면 자동으로 안 뜸
   var KEY = 'academyPopupHideUntil';
   var today = new Date().toISOString().slice(0, 10);
   if (today > END) return;
