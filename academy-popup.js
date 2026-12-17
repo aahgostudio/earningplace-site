@@ -32,7 +32,7 @@
   bg.innerHTML =
     '<div class="ap" role="dialog" aria-label="리츠 아카데미 창업반 1기 모집">' +
       '<div class="ap-track">' + IMGS.map(function (n, i) {
-        return '<img src="' + base + n + '.jpg" alt="창업반 안내 ' + (i + 1) + '/' + IMGS.length + '"' + (i ? ' loading="lazy"' : '') + '>';
+        return '<img src="' + base + n + '.jpg?v=1217b" alt="창업반 안내 ' + (i + 1) + '/' + IMGS.length + '"' + (i ? ' loading="lazy"' : '') + '>';
       }).join('') + '</div>' +
       '<div class="ap-dots">' + IMGS.map(function (_, i) { return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join('') + '</div>' +
       '<div class="ap-cta"><a class="t" href="tel:01071932246">📞 상담 전화</a>' +
