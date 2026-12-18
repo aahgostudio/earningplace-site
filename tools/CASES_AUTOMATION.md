@@ -1,7 +1,7 @@
 # 작업 사례 자동 채우기 (매일 저녁 예약 작업용)
 
-대상: https://earningplace.kr/ritz/cases/ 와 홈 '직접 다녀온 현장' 칸.
-데이터: `ritz/cases/cases.json` 하나만 고치고 `python3 tools/build_cases.py` 로 페이지를 다시 만든다. HTML 카드를 손으로 고치지 않는다.
+대상: https://earningplace.kr/clean/cases/ 와 홈 '직접 다녀온 현장' 칸.
+데이터: `clean/cases/cases.json` 하나만 고치고 `python3 tools/build_cases.py` 로 페이지를 다시 만든다. HTML 카드를 손으로 고치지 않는다.
 
 ## 사진 창고 (대표님 PC)
 `C:\Users\landy\Desktop\어닝플레이스 창고\01 리츠종합클린\`
@@ -31,23 +31,23 @@
 3. `cases.json` 에 넣는 위치: 정기(regular) 사례는 기존 정기 사례들 맨 앞, 나머지는 같은 종류 중 날짜 최신순. 홈에는 맨 앞 3개가 나간다.
 4. `python3 tools/build_cases.py` 실행 → 로컬에서 페이지를 열어 카드·사진이 정상인지 확인.
 5. 커밋 메시지 `작업 사례 자동 추가: <현장 요약>` 로 main 에 push.
-6. 1~2분 뒤 https://earningplace.kr/ritz/cases/ 에서 새 카드가 뜨는지 확인.
+6. 1~2분 뒤 https://earningplace.kr/clean/cases/ 에서 새 카드가 뜨는지 확인.
 
 ## 필터에 'move'(입주·이사) 버튼이 없을 때
-입주·이사 사례를 처음 넣는 날, `ritz/cases/index.html` 필터에 `<button data-f="move">입주·이사</button>` 를 추가한다.
+입주·이사 사례를 처음 넣는 날, `clean/cases/index.html` 필터에 `<button data-f="move">입주·이사</button>` 를 추가한다.
 
 ## 현장 영상 (릴스) 같이 넣기 — 2026-12-01 추가
 - 그 현장 `홍보물/*릴스*/` 안에 완성 릴스 mp4(`릴스_*.mp4`)가 있으면 웹용으로 줄여서 같이 넣는다:
   `ffmpeg -i 원본.mp4 -an -vf "scale=540:-2,fps=30" -c:v libx264 -preset veryfast -crf 28 -pix_fmt yuv420p -movflags +faststart video/cases/<id>.mp4`
   포스터: `ffmpeg -ss 0.5 -i video/cases/<id>.mp4 -frames:v 1 -q:v 4 video/cases/<id>.jpg`
 - 2초 간격 프레임 시트를 만들어 직접 보고, 손님 가게 이름·간판·전화번호·사람 얼굴이 읽히는 구간은 boxblur로 가린다(예: 봉황동 2.35~4.55초 유리문 글씨).
-- `ritz/cases/videos.json` 맨 앞에 `{"id","tag","title","note"}` 추가(title은 릴스 첫 자막 요약, note는 한 줄), cases.json 그 사례에 `"video": "<id>"`.
+- `clean/cases/videos.json` 맨 앞에 `{"id","tag","title","note"}` 추가(title은 릴스 첫 자막 요약, note는 한 줄), cases.json 그 사례에 `"video": "<id>"`.
 - 홈·/ritz에는 videos.json 앞 4편만, 사례 페이지에는 전부 나간다. 영상은 하루 최대 2편.
 - 입주·이사 사례는 `t`에 `move`, 특수청소는 `special`.
 
 ## 지역 표시·지역별 현황 — 2026-12-18 추가
 - 카드 사진에 `📍 구·동` 칩이 자동으로 붙는다(area의 ` · ` 앞부분). 그래서 area 앞부분은 꼭 `구 동` 또는 `시 구 동` 형식으로 쓴다.
-- /ritz/cases 맨 위 '지금까지 기록한 현장' 상자(부산 구별 막대·울산경남·최근 다녀온 곳 5곳)는 build_cases.py가 cases.json으로 자동 계산한다. 같은 src는 1곳으로 센다.
+- /clean/cases 맨 위 '지금까지 기록한 현장' 상자(부산 구별 막대·울산경남·최근 다녀온 곳 5곳)는 build_cases.py가 cases.json으로 자동 계산한다. 같은 src는 1곳으로 센다.
 - 구가 area에 없고 동만 있으면 build_cases.py의 DONG 표에 동→구를 추가한다(없으면 '부산 기타'로 셈).
 - 2026-12-18 대표님 지시로 밀린 사례 15건을 한 번에 넣음. 평소엔 하루 최대 3건 규칙 그대로.
 - /ritz '부산·울산·경남, 어디든 직접 갑니다' 상자: 지역별 최근 사례 5개가 3초마다 돌아가고, 7일 이내 사례엔 NEW(목록·지도 점 둘 다). 날짜 판단은 방문자 브라우저에서 하므로 매일 다시 빌드 안 해도 7일 지나면 NEW가 자동으로 빠진다.
