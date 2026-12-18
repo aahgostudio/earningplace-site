@@ -37,6 +37,29 @@
 .case p{font-size:14px;color:var(--sub)}
 .case .more{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--ritz)}
 .case.hide{display:none}
+.rstat{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 16px 12px}
+.rs-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.rs-top b{font-size:17px;font-weight:800}.rs-top b em{font-style:normal;color:#F68B1F;font-size:22px;margin:0 2px}
+.rs-top span{font-size:12px;color:var(--sub)}
+.rs-sum{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}
+.rs-sum button{font:inherit;border:1px solid var(--line);background:#F7F8FB;border-radius:12px;padding:8px 2px;cursor:pointer;text-align:center;color:inherit}
+.rs-sum button b{display:block;font-size:20px;font-weight:800;color:var(--ritz);line-height:1.1}.rs-sum button span{font-size:11px;color:var(--sub);font-weight:700}
+.rs-sum button.on{background:var(--ritz);border-color:var(--ritz)}.rs-sum button.on b,.rs-sum button.on span{color:#fff}
+.rs-h{margin:14px 0 6px;font-size:13px;font-weight:800;color:var(--ritz)}
+.rs-bars{display:grid;gap:5px}
+.rs-bars button{font:inherit;display:grid;grid-template-columns:72px 1fr 30px;align-items:center;gap:8px;border:0;background:none;padding:3px 4px;border-radius:8px;cursor:pointer;color:inherit;text-align:left}
+.rs-bars button:hover,.rs-bars button.on{background:#FFF4E8}
+.rs-bars .gl{font-size:13px;font-weight:700;white-space:nowrap}
+.rs-bars .gb{height:12px;background:#EEF1F7;border-radius:99px;overflow:hidden}.rs-bars .gb i{display:block;height:100%;background:linear-gradient(90deg,#16347A,#2F5BC4);border-radius:99px}
+.rs-bars button.on .gb i{background:#F68B1F}
+.rs-bars .gn{font-size:13px;font-weight:800;color:var(--ritz);text-align:right}
+.rs-recent{margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
+.rs-recent ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:5px}
+.rs-recent li{display:flex;gap:8px;font-size:13px;align-items:baseline}.rs-recent li i{font-style:normal;font-weight:800;color:#F68B1F;min-width:38px}.rs-recent li span{color:var(--sub);margin-left:auto;white-space:nowrap}
+.rs-recent li.new i:after{content:"NEW";margin-left:4px;font-size:9px;background:#E11D48;color:#fff;border-radius:4px;padding:1px 4px;vertical-align:2px}
+.rs-note{margin-top:8px;font-size:12px;color:var(--sub)}
+.gsel{display:none;margin-top:10px;font-size:13px;font-weight:700;color:var(--ritz)}.gsel.on{display:block}.gsel button{font:inherit;border:0;background:#EEF1F7;border-radius:99px;padding:3px 10px;margin-left:6px;cursor:pointer}
+.case .ph .loc.tl{top:10px!important;bottom:auto}.case .ph .loc{top:auto;bottom:10px;left:10px;background:#ffffffee!important;color:#16347A!important;box-shadow:0 1px 4px #0002}
 </style>
 </head>
 <body class="t-ritz has-mcall">
@@ -49,6 +72,8 @@
   <div class="eyebrow">CASES</div>
   <h2>직접 다녀온 현장</h2>
   <p class="lead">작업 전·후 사진 그대로 올립니다. 정기 관리 현장부터 보여드릴게요. 비슷한 공간이면 견적 문의 때 말씀해 주세요.</p>
+
+  <div class="rstat"><!--rstat--><div class="rs-top"><b>📍 지금까지 기록한 현장 <em>60</em>곳</b><span>최근 업데이트 12.17</span></div><div class="rs-sum"><button type="button" data-rr="busan"><b>49</b><span>부산</span></button><button type="button" data-rr="ulsan"><b>2</b><span>울산</span></button><button type="button" data-rr="changwon"><b>4</b><span>창원권</span></button><button type="button" data-rr="gimhae"><b>4</b><span>김해</span></button><button type="button" data-rr="yangsan"><b>1</b><span>양산</span></button></div><div class="rs-h">부산 구별</div><div class="rs-bars"><button type="button" data-g="해운대구" data-r="busan"><span class="gl">해운대구</span><span class="gb"><i style="width:100%"></i></span><span class="gn">11</span></button><button type="button" data-g="부산진구" data-r="busan"><span class="gl">부산진구</span><span class="gb"><i style="width:91%"></i></span><span class="gn">10</span></button><button type="button" data-g="수영구" data-r="busan"><span class="gl">수영구</span><span class="gb"><i style="width:55%"></i></span><span class="gn">6</span></button><button type="button" data-g="동구" data-r="busan"><span class="gl">동구</span><span class="gb"><i style="width:45%"></i></span><span class="gn">5</span></button><button type="button" data-g="동래구" data-r="busan"><span class="gl">동래구</span><span class="gb"><i style="width:27%"></i></span><span class="gn">3</span></button><button type="button" data-g="연제구" data-r="busan"><span class="gl">연제구</span><span class="gb"><i style="width:27%"></i></span><span class="gn">3</span></button><button type="button" data-g="강서구" data-r="busan"><span class="gl">강서구</span><span class="gb"><i style="width:18%"></i></span><span class="gn">2</span></button><button type="button" data-g="남구" data-r="busan"><span class="gl">남구</span><span class="gb"><i style="width:18%"></i></span><span class="gn">2</span></button><button type="button" data-g="사하구" data-r="busan"><span class="gl">사하구</span><span class="gb"><i style="width:18%"></i></span><span class="gn">2</span></button><button type="button" data-g="금정구" data-r="busan"><span class="gl">금정구</span><span class="gb"><i style="width:9%"></i></span><span class="gn">1</span></button><button type="button" data-g="서구" data-r="busan"><span class="gl">서구</span><span class="gb"><i style="width:9%"></i></span><span class="gn">1</span></button><button type="button" data-g="부산 기타" data-r="busan"><span class="gl">부산 기타</span><span class="gb"><i style="width:27%"></i></span><span class="gn">3</span></button></div><div class="rs-h">울산 · 경남</div><div class="rs-bars"><button type="button" data-g="울산" data-r="ulsan"><span class="gl">울산</span><span class="gb"><i style="width:18%"></i></span><span class="gn">2</span></button><button type="button" data-g="창원권" data-r="changwon"><span class="gl">창원권</span><span class="gb"><i style="width:36%"></i></span><span class="gn">4</span></button><button type="button" data-g="김해" data-r="gimhae"><span class="gl">김해</span><span class="gb"><i style="width:36%"></i></span><span class="gn">4</span></button><button type="button" data-g="양산" data-r="yangsan"><span class="gl">양산</span><span class="gb"><i style="width:9%"></i></span><span class="gn">1</span></button></div><div class="rs-recent"><b class="rs-h" style="margin:0">최근 다녀온 곳</b><ul><li class="new"><i>12.17</i>부산진구<span>외창청소</span></li><li class="new"><i>12.17</i>해운대구 우동<span>이사청소</span></li><li class="new"><i>12.17</i>부산진구 전포동<span>퇴실청소</span></li><li><i>12.16</i>부산진구<span>리모델링 이사청소</span></li><li><i>12.16</i>사하구<span>이사청소</span></li></ul></div><p class="rs-note">막대를 누르면 그 지역 사례만 모아 보여드려요.</p></div><!--/rstat-->
 
   <div class="reelhead"><b>▶ 현장 영상</b><span class="cnt"></span><span>소리 없이 자동 재생 · 눌러서 크게 보기</span><span class="rnav"><button type="button" data-d="-1" aria-label="이전">‹</button><button type="button" data-d="1" aria-label="다음">›</button></span></div>
   <div class="reels">
@@ -86,349 +111,455 @@
   </div>
   <div class="filters rf" role="tablist" aria-label="지역">
     <span class="rl">📍 지역</span>
-    <button class="on" data-r="all">전체 <i>48</i></button>
-    <button data-r="busan">부산 <i>38</i></button>
+    <button class="on" data-r="all">전체 <i>63</i></button>
+    <button data-r="busan">부산 <i>51</i></button>
     <button data-r="ulsan">울산 <i>2</i></button>
-    <button data-r="changwon">창원·마산·진해 <i>3</i></button>
+    <button data-r="changwon">창원·마산·진해 <i>5</i></button>
     <button data-r="gimhae">김해 <i>4</i></button>
     <button data-r="yangsan">양산 <i>1</i></button>
   </div>
 
+  <div class="gsel" id="gsel">📍 <b></b> 현장만 보는 중<button type="button" id="gclr">전체 보기 ✕</button></div>
   <div class="cases">
-    <a class="case" data-t="floor biz" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/public.jpg" alt="300평 강당부터 계단까지, 이틀 만에 새 바닥처럼" loading="lazy"></div>
+    <a class="case" data-t="floor biz" data-r="busan" data-g="부산 기타" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/public.jpg" alt="300평 강당부터 계단까지, 이틀 만에 새 바닥처럼" loading="lazy"><span class="loc tl">📍 부산 공공기관</span></div>
       <div class="bd"><div class="meta"><span class="tag">바닥 미싱·코팅</span><span class="area">부산 공공기관 · 약 300평</span></div>
       <h3>300평 강당부터 계단까지, 이틀 만에 새 바닥처럼</h3>
       <p>데코타일·에폭시 바닥을 기계로 세척하고 코팅. 깊게 스민 계단 얼룩까지 걷어냈어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="regular biz" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/haeundae-shop.jpg" alt="복도 타일, 정기 방문마다 물청소로" loading="lazy"></div>
+    <a class="case" data-t="regular biz" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/haeundae-shop.jpg" alt="복도 타일, 정기 방문마다 물청소로" loading="lazy"><span class="loc tl">📍 해운대구</span></div>
       <div class="bd"><div class="meta"><span class="tag">상가 정기청소</span><span class="area">해운대구 · 상가 복도</span></div>
       <h3>복도 타일, 정기 방문마다 물청소로</h3>
       <p>세제를 풀어 복도 타일 바닥을 밀고 물기까지 걷어내요. 엘리베이터 바닥도 함께 닦아요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="regular" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/jaesong.jpg" alt="계단참 하얀 얼룩, 광이 살아나게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="regular" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jaesong.jpg" alt="계단참 하얀 얼룩, 광이 살아나게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구 재송동</span></div>
       <div class="bd"><div class="meta"><span class="tag">계단 정기청소</span><span class="area">해운대구 재송동 · 건물 공용 계단</span></div>
       <h3>계단참 하얀 얼룩, 광이 살아나게</h3>
       <p>계단은 위에서부터 한 칸씩 모서리까지. 계단참 바닥은 얼룩을 걷어내고 광을 살렸어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="regular biz" data-r="busan" href="https://www.instagram.com/ritzcleanworks" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/jidaeru.jpg" alt="월요일 출근 전, 조용히 끝내는 정기청소" loading="lazy"><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="regular biz" data-r="busan" data-g="동래구" href="https://www.instagram.com/ritzcleanworks" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jidaeru.jpg" alt="월요일 출근 전, 조용히 끝내는 정기청소" loading="lazy"><span class="loc tl">📍 동래구</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">사무실 정기청소</span><span class="area">동래구 · 사무실</span></div>
       <h3>월요일 출근 전, 조용히 끝내는 정기청소</h3>
       <p>일요일 아침 방문. 바닥 밀고, 화장실은 변기 안쪽과 소변기 배수구까지.</p>
       <span class="more">영상 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz special" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/jinbu-window.jpg" alt="흐리던 커튼월 유리, 하늘이 비치게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="biz special" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jinbu-window.jpg" alt="흐리던 커튼월 유리, 하늘이 비치게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">외창청소</span><span class="area">부산진구 · 건물 외벽 유리</span></div>
       <h3>흐리던 커튼월 유리, 하늘이 비치게</h3>
       <p>고소작업차 바스켓을 타고 높이를 옮겨가며 바깥 유리면을 닦고, 출입구 캐노피 주변은 물을 뿌려 세척했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz" data-r="ulsan" href="https://www.instagram.com/ritzcleanworks" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/cheongok.jpg" alt="멀쩡해 보이던 매장 바닥, 거품이 회색으로" loading="lazy"><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="biz" data-r="ulsan" data-g="울산" href="https://www.instagram.com/ritzcleanworks" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/cheongok.jpg" alt="멀쩡해 보이던 매장 바닥, 거품이 회색으로" loading="lazy"><span class="loc tl">📍 울산 천곡동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">상가 바닥 세척</span><span class="area">울산 천곡동 · 상가 20평</span></div>
       <h3>멀쩡해 보이던 매장 바닥, 거품이 회색으로</h3>
       <p>세제를 풀고 기계로 바닥을 문질렀어요. 물걸레질로는 안 보이던 색과 벽 모서리 검은 줄까지 같이 챙겼어요.</p>
       <span class="more">현장 영상 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz" data-r="ulsan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/ulsan-dal.jpg" alt="테이프 자국 남은 바닥, 조명이 비치게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="biz" data-r="ulsan" data-g="울산" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/ulsan-dal.jpg" alt="테이프 자국 남은 바닥, 조명이 비치게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 울산 남구 달동</span></div>
       <div class="bd"><div class="meta"><span class="tag">사무실 청소</span><span class="area">울산 남구 달동 · 사무실 40평</span></div>
       <h3>테이프 자국 남은 바닥, 조명이 비치게</h3>
       <p>짐 빠진 바닥의 테이프 자국과 먼지, 창턱·회의 테이블, 화장실과 계단까지 정리했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz" data-r="changwon" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/yongwon.jpg" alt="인테리어 끝난 매장, 오픈 준비 끝" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="biz" data-r="changwon" data-g="창원권" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yongwon.jpg" alt="인테리어 끝난 매장, 오픈 준비 끝" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 창원 진해구 용원동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">상가 청소</span><span class="area">창원 진해구 용원동 · 상가 15평</span></div>
       <h3>인테리어 끝난 매장, 오픈 준비 끝</h3>
       <p>하얀 먼지 앉은 바닥과 창틀 레일 흙먼지, 실링팬·시스템에어컨까지 정리했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz" data-r="gimhae" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/gwandong.jpg" alt="아침 9시부터 정오까지, 10평 상가 하루 기록" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="biz" data-r="gimhae" data-g="김해" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/gwandong.jpg" alt="아침 9시부터 정오까지, 10평 상가 하루 기록" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 김해 관동동</span></div>
       <div class="bd"><div class="meta"><span class="tag">상가 청소</span><span class="area">김해 관동동 · 1층 상가 10평</span></div>
       <h3>아침 9시부터 정오까지, 10평 상가 하루 기록</h3>
       <p>얼룩 번진 화장실 타일 바닥과 벽면, 홀 바닥까지 장비로 세척했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz floor" data-r="gimhae" href="https://blog.naver.com/landys_earningplace/224446629410" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/bonghwang.jpg" alt="공사 끝난 상가, 손님 맞을 준비 끝" loading="lazy"><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="biz floor" data-r="gimhae" data-g="김해" href="https://blog.naver.com/landys_earningplace/224446629410" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/bonghwang.jpg" alt="공사 끝난 상가, 손님 맞을 준비 끝" loading="lazy"><span class="loc tl">📍 김해 봉황동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">공사 후 청소</span><span class="area">김해 봉황동 · 2층 상가</span></div>
       <h3>공사 끝난 상가, 손님 맞을 준비 끝</h3>
       <p>유리창·창틀, 1층 외부 시트지 제거, 1·2층 바닥과 화장실 공사 분진까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/beomil.jpg" alt="주방 있는 매장, 아침부터 저녁까지 하루 청소" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="biz" data-r="busan" data-g="강서구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/saenggok-cafe.jpg" alt="분진 가득한 바 안쪽 바닥, 줄눈까지" loading="lazy"><span class="loc tl">📍 강서구 생곡동</span></div>
+      <div class="bd"><div class="meta"><span class="tag">상가 청소</span><span class="area">강서구 생곡동 · 카페 상가</span></div>
+      <h3>분진 가득한 바 안쪽 바닥, 줄눈까지</h3>
+      <p>오픈 전 카페의 유리창·창틀을 닦고, 바 안쪽 바닥 분진을 걷어내 줄눈까지 정리했어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="biz" data-r="busan" data-g="동구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/beomil.jpg" alt="주방 있는 매장, 아침부터 저녁까지 하루 청소" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 동구 범일동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">매장 청소</span><span class="area">부산 동구 범일동 · 상가 매장</span></div>
       <h3>주방 있는 매장, 아침부터 저녁까지 하루 청소</h3>
       <p>수납장·싱크대 하부장 속, 냉장고, 에어컨 분해 세척, 바닥 장비 세척과 계단까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz floor" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/dangni-academy.jpg" alt="공사 먼지 가득한 새 학원, 개원 전 새 공간으로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="biz floor" data-r="busan" data-g="사하구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/dangni-academy.jpg" alt="공사 먼지 가득한 새 학원, 개원 전 새 공간으로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 사하구 당리동</span></div>
       <div class="bd"><div class="meta"><span class="tag">준공 청소</span><span class="area">사하구 당리동 · 학원</span></div>
       <h3>공사 먼지 가득한 새 학원, 개원 전 새 공간으로</h3>
       <p>바닥 공사 먼지, 유리창, 계단, 화장실 세면대까지 준공 청소.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz floor" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/daeyeon-office.jpg" alt="검게 찌든 사무실 바닥, 광이 돌 때까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="biz floor" data-r="busan" data-g="남구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/daeyeon-office.jpg" alt="검게 찌든 사무실 바닥, 광이 돌 때까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 남구 대연동</span></div>
       <div class="bd"><div class="meta"><span class="tag">사무실 청소</span><span class="area">남구 대연동 · 사무실</span></div>
       <h3>검게 찌든 사무실 바닥, 광이 돌 때까지</h3>
       <p>바닥 묵은 때를 기계로 걷어내고, 창틀 레일·싱크대·하부장까지 닦았어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz special" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/pigeon.jpg" alt="비둘기 흔적 뒤덮인 실외기, 원래 색으로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="biz special" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/pigeon.jpg" alt="비둘기 흔적 뒤덮인 실외기, 원래 색으로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구 양정동</span></div>
       <div class="bd"><div class="meta"><span class="tag">실외기 특수청소</span><span class="area">부산진구 양정동 · 건물 실외기</span></div>
       <h3>비둘기 흔적 뒤덮인 실외기, 원래 색으로</h3>
       <p>실외기 윗면·측면과 받침대 주변의 배설물·둥지 흔적을 정리했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="special" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/aircon.jpg" alt="분해해 보니 송풍팬 안쪽까지 시커멓게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="special" data-r="busan" data-g="부산 기타" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/aircon.jpg" alt="분해해 보니 송풍팬 안쪽까지 시커멓게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산</span></div>
       <div class="bd"><div class="meta"><span class="tag">에어컨 분해세척</span><span class="area">부산 · 천장형 에어컨</span></div>
       <h3>분해해 보니 송풍팬 안쪽까지 시커멓게</h3>
       <p>커버와 부품을 분해해서 송풍팬과 안쪽까지 세척했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/udong-24b.jpg" alt="부스러기 깔린 베란다, 타일 광이 다시" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/udong-24b.jpg" alt="부스러기 깔린 베란다, 타일 광이 다시" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구 우동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">해운대구 우동 · 아파트 24평</span></div>
       <h3>부스러기 깔린 베란다, 타일 광이 다시</h3>
       <p>베란다 바닥과 문 레일 검은 때를 정리하고, 상하부장 안쪽·욕실 배수구·방 조명 커버까지 떼어내 챙겼어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/jeonpo-theview.jpg" alt="먼지 내려앉은 창틀 레일, 홈까지 정리" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jeonpo-theview.jpg" alt="먼지 내려앉은 창틀 레일, 홈까지 정리" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구 전포동</span></div>
       <div class="bd"><div class="meta"><span class="tag">퇴실청소</span><span class="area">부산진구 전포동 · 더뷰</span></div>
       <h3>먼지 내려앉은 창틀 레일, 홈까지 정리</h3>
       <p>창틀 레일과 변기 테두리 안쪽, 욕실 환풍기 커버, 냉동실 서랍, 인덕션·세탁기·에어컨 필터까지 하나씩 열어 정리했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/jeonpo-48.jpg" alt="박스 놓인 공사 직후 주방, 바닥까지 정리" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jeonpo-48.jpg" alt="박스 놓인 공사 직후 주방, 바닥까지 정리" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구</span></div>
       <div class="bd"><div class="meta"><span class="tag">리모델링 이사청소</span><span class="area">부산진구 · 아파트 48평</span></div>
       <h3>박스 놓인 공사 직후 주방, 바닥까지 정리</h3>
       <p>서랍을 빼서 하나씩 닦고, 하부장 안쪽·붙박이장·베란다 창틀 레일까지 챙겼어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/hasin-23.jpg" alt="검게 번진 베란다 모서리, 벽 아래까지 환하게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="사하구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/hasin-23.jpg" alt="검게 번진 베란다 모서리, 벽 아래까지 환하게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 사하구</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">사하구 · 아파트 23평</span></div>
       <h3>검게 번진 베란다 모서리, 벽 아래까지 환하게</h3>
       <p>베란다 모서리·창틀 레일을 닦고, 후드 필터·가스레인지 받침 분리 세척, 욕실 물때까지 챙겼어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/udong-24.jpg" alt="공사 분진 쌓인 하부장, 배관 아래까지 말끔히" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/udong-24.jpg" alt="공사 분진 쌓인 하부장, 배관 아래까지 말끔히" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구 우동</span></div>
       <div class="bd"><div class="meta"><span class="tag">리모델링 이사청소</span><span class="area">해운대구 우동 · 아파트 24평</span></div>
       <h3>공사 분진 쌓인 하부장, 배관 아래까지 말끔히</h3>
       <p>창틀 레일 분진, 싱크대 하부장·서랍장 안쪽, 욕실 환풍기 커버·배수구까지 분리해서 닦았어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="gimhae" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/jangyu-yega.jpg" alt="바깥 창틀 레일 검은 때, 홈까지 말끔히" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="gimhae" data-g="김해" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jangyu-yega.jpg" alt="바깥 창틀 레일 검은 때, 홈까지 말끔히" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 김해 장유</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">김해 장유 · 장유쌍용예가2차 아파트</span></div>
       <h3>바깥 창틀 레일 검은 때, 홈까지 말끔히</h3>
       <p>바깥 창틀·베란다 문 레일을 닦고, 다용도실 배수구는 분리 세척, 욕실 환풍기 커버까지 떼어내 챙겼어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/yangjeong-haegang.jpg" alt="배수구 부품 하나하나, 분리해서 다시 맑게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/seomyeon-8.jpg" alt="누렇게 변한 환풍기 커버, 떼어서 닦기" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구 서면</span></div>
+      <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">부산진구 서면 · 원룸 8평</span></div>
+      <h3>누렇게 변한 환풍기 커버, 떼어서 닦기</h3>
+      <p>욕실 환풍기 커버를 떼어 닦고, 에어컨·후드 필터, 싱크볼 거름망, 세탁기 고무패킹과 세제통까지 빼서 청소했어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="changwon" data-g="창원권" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/sangnam-7.jpg" alt="물자국 남은 싱크볼, 배수구 부품까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 창원 성산구 상남동</span></div>
+      <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">창원 성산구 상남동 · 오피스텔 7평</span></div>
+      <h3>물자국 남은 싱크볼, 배수구 부품까지</h3>
+      <p>싱크볼 배수구 부품을 빼서 닦고, 에어컨 필터·후드 안쪽, 냉장고 선반과 트레이까지 따로 세척했어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="동구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/choryang-27.jpg" alt="배수구 둘레 누런 물때, 걷어낸 싱크" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 동구 초량동</span></div>
+      <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">동구 초량동 · 아파트 27평</span></div>
+      <h3>배수구 둘레 누런 물때, 걷어낸 싱크</h3>
+      <p>싱크볼 배수구 물때를 걷어내고, 욕실 환풍기 커버·배수구 분리 세척, 빌트인 오븐 안쪽 유리까지 닦았어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yangjeong-haegang.jpg" alt="배수구 부품 하나하나, 분리해서 다시 맑게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구 양정동</span></div>
       <div class="bd"><div class="meta"><span class="tag">퇴실청소</span><span class="area">부산진구 양정동 · 해강쉐르빌</span></div>
       <h3>배수구 부품 하나하나, 분리해서 다시 맑게</h3>
       <p>욕실 배수구 부품과 천장 환풍기, 후드 필터를 떼어내 세척하고 창틀 레일·냉장고 안쪽까지 닦았어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="yangsan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/yangsan-34.jpg" alt="공사 먼지 쌓인 레일, 홈 끝까지 하얗게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="changwon" data-g="창원권" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/gapo-34.jpg" alt="녹물 번진 베란다 배수구, 분리 세척" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 창원 마산합포구</span></div>
+      <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">창원 마산합포구 · 아파트 34평</span></div>
+      <h3>녹물 번진 베란다 배수구, 분리 세척</h3>
+      <p>베란다·욕실 배수구를 분리해 세척하고, 후드·에어컨 필터, 욕실 환풍기 커버, 방충망 떼어낸 창틀까지 닦았어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="서구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/daeti-23.jpg" alt="모래먼지 쌓인 레일, 물세척으로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 서구</span></div>
+      <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">서구 · 아파트 23평</span></div>
+      <h3>모래먼지 쌓인 레일, 물세척으로</h3>
+      <p>창틀 레일은 물세척으로 홈 사이까지 씻어내고, 배수구 안쪽과 천장 환기구 커버까지 열어 닦았어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="금정구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/geumjeong-14.jpg" alt="기름때 남은 가스레인지, 화구까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 금정구</span></div>
+      <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">금정구 · 아파트 14평</span></div>
+      <h3>기름때 남은 가스레인지, 화구까지</h3>
+      <p>가스레인지 화구까지 닦고, 서랍을 빼 수납장 레일, 조명·환풍기 커버, 욕실·다용도실 배수구 안쪽까지 청소했어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="수영구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/suyeong-24.jpg" alt="먼지 쌓인 창틀 레일, 홈까지 말끔하게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 수영구</span></div>
+      <div class="bd"><div class="meta"><span class="tag">입주청소</span><span class="area">수영구 · 아파트 24평</span></div>
+      <h3>먼지 쌓인 창틀 레일, 홈까지 말끔하게</h3>
+      <p>창틀 레일 홈을 닦고, 서랍을 하나씩 빼 수납장 레일까지, 후드 필터와 욕실·베란다 배수구는 분리해 세척했어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="yangsan" data-g="양산" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yangsan-34.jpg" alt="공사 먼지 쌓인 레일, 홈 끝까지 하얗게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 경남 양산시</span></div>
       <div class="bd"><div class="meta"><span class="tag">리모델링 이사청소</span><span class="area">경남 양산시 · 아파트 34평</span></div>
       <h3>공사 먼지 쌓인 레일, 홈 끝까지 하얗게</h3>
       <p>부분리모델링 후 창틀 레일, 다용도실, 수납장·서랍 안쪽, 베란다, 욕실까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/daecheon-51.jpg" alt="올리모델링 끝난 집, 베란다 물때까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/daecheon-51.jpg" alt="올리모델링 끝난 집, 베란다 물때까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구</span></div>
       <div class="bd"><div class="meta"><span class="tag">리모델링 이사청소</span><span class="area">해운대구 · 아파트 51평</span></div>
       <h3>올리모델링 끝난 집, 베란다 물때까지</h3>
       <p>창틀 레일 공사 부스러기, 창문 분리 세척, 베란다 바닥, 욕실 환풍구·배수구까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/millak-32.jpg" alt="서랍 하나, 레일 한 줄까지 비워 낸 새 출발" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="수영구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/millak-32.jpg" alt="서랍 하나, 레일 한 줄까지 비워 낸 새 출발" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 수영구 민락동</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">수영구 민락동 · 아파트 32평</span></div>
       <h3>서랍 하나, 레일 한 줄까지 비워 낸 새 출발</h3>
       <p>싱크볼 물얼룩, 아일랜드, 수납장 서랍·레일, 창틀 레일, 욕실 배수구까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/toam-oneroom.jpg" alt="빈 방이라도 싱크볼 녹 자국까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/toam-oneroom.jpg" alt="빈 방이라도 싱크볼 녹 자국까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구 재송동</span></div>
       <div class="bd"><div class="meta"><span class="tag">퇴실청소</span><span class="area">해운대구 재송동 · 토암아트빌 원룸</span></div>
       <h3>빈 방이라도 싱크볼 녹 자국까지</h3>
       <p>방 바닥, 싱크볼·가스레인지, 욕실, 다용도실 바닥·배수구, 창틀 레일까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/namgu-tips.jpg" alt="빼고, 열고, 분리해야 보이는 곳 5가지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="강서구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/myeongji-27.jpg" alt="얼룩 남은 욕실 바닥, 깔끔하게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 강서구 명지동</span></div>
+      <div class="bd"><div class="meta"><span class="tag">리모델링 이사청소</span><span class="area">강서구 명지동 · 아파트 27평</span></div>
+      <h3>얼룩 남은 욕실 바닥, 깔끔하게</h3>
+      <p>부분 리모델링 후 욕실 바닥·욕조 하단을 닦고, 창틀 레일은 부품을 분리해 홈 구석까지, 서랍은 빼서 안쪽까지 챙겼어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="동래구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/dongnae-1201.jpg" alt="먼지 쌓인 창틀 레일, 첫날처럼" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 동래구</span></div>
+      <div class="bd"><div class="meta"><span class="tag">입주 전 호실청소</span><span class="area">동래구 · 아파트</span></div>
+      <h3>먼지 쌓인 창틀 레일, 첫날처럼</h3>
+      <p>창틀 레일과 인덕션 아래 틈, 욕실 배수구·환풍기 필터까지 분리해서 닦았어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jaesong-1127.jpg" alt="검은 때 쌓인 창틀 레일, 홈 따라 말끔히" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구 재송동</span></div>
+      <div class="bd"><div class="meta"><span class="tag">퇴실청소</span><span class="area">해운대구 재송동 · 원룸 8평</span></div>
+      <h3>검은 때 쌓인 창틀 레일, 홈 따라 말끔히</h3>
+      <p>창틀 레일 홈을 따라 먼지와 때를 닦고, 에어컨 필터·욕실 배수구 주변·냉장고 속까지 정리했어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="남구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/namgu-tips.jpg" alt="빼고, 열고, 분리해야 보이는 곳 5가지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 남구</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소 팁</span><span class="area">남구 · 아파트 33평</span></div>
       <h3>빼고, 열고, 분리해야 보이는 곳 5가지</h3>
       <p>욕실 배수구, 환풍구 커버, 서랍 레일, 창틀 레일, 주방 후드 필터 — 분리해서 닦는 곳.</p>
       <span class="more">글 보기 →</span></div>
     </a>
-    <a class="case" data-t="biz" data-r="changwon" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/yongwon-steps.jpg" alt="상가 청소는 이 순서로 해요" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="biz" data-r="changwon" data-g="창원권" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yongwon-steps.jpg" alt="상가 청소는 이 순서로 해요" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 창원 진해구 용원동</span></div>
       <div class="bd"><div class="meta"><span class="tag">작업 과정</span><span class="area">창원 진해구 용원동 · 상가 15평</span></div>
       <h3>상가 청소는 이 순서로 해요</h3>
       <p>시스템에어컨 보호부터 바닥 광까지 — 위에서 아래로, 안쪽에서 바깥으로.</p>
       <span class="more">글 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/yangjeong-check.jpg" alt="퇴실 전에 꼭 확인할 7곳" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yangjeong-check.jpg" alt="퇴실 전에 꼭 확인할 7곳" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구 양정동</span></div>
       <div class="bd"><div class="meta"><span class="tag">퇴실청소 체크리스트</span><span class="area">부산진구 양정동 · 해강쉐르빌 쓰리룸</span></div>
       <h3>퇴실 전에 꼭 확인할 7곳</h3>
       <p>가구 옆 바닥 틈부터 욕실 바닥까지, 퇴실청소 체크리스트와 자주 묻는 질문.</p>
       <span class="more">글 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/beomilro-8.jpg" alt="창틀 레일 홈, 두껍게 쌓인 먼지까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/beomilro-8.jpg" alt="창틀 레일 홈, 두껍게 쌓인 먼지까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">부산진구 · 아파트 8평</span></div>
       <h3>창틀 레일 홈, 두껍게 쌓인 먼지까지</h3>
       <p>창틀 레일, 주방 상판·쿡탑 아래, 싱크볼, 냉장고·수납장 속, 욕실 배수구까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/jaesong-oneroom.jpg" alt="세탁기 입구 얼룩까지, 다음 분을 위해" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jaesong-oneroom.jpg" alt="세탁기 입구 얼룩까지, 다음 분을 위해" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구 재송동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">퇴실청소</span><span class="area">해운대구 재송동 · 원룸 8평</span></div>
       <h3>세탁기 입구 얼룩까지, 다음 분을 위해</h3>
       <p>방 바닥, 주방 싱크, 욕실 변기·수전, 세탁기 입구·뚜껑, 벽걸이 에어컨 필터, 창틀 레일.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/udong.jpg" alt="86평 대형 평수, 가스레인지 화구부터 욕실 바닥까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/udong.jpg" alt="86평 대형 평수, 가스레인지 화구부터 욕실 바닥까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구 우동</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">해운대구 우동 · 아파트 86평</span></div>
       <h3>86평 대형 평수, 가스레인지 화구부터 욕실 바닥까지</h3>
       <p>가스레인지 화구, 후드 필터, 냉장고 선반·서랍, 시스템에어컨 커버, 베란다와 욕실 바닥.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/namgu-33.jpg" alt="공사 먼지 내려앉은 욕실 바닥까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="남구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/namgu-33.jpg" alt="공사 먼지 내려앉은 욕실 바닥까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 남구</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">남구 · 아파트 33평</span></div>
       <h3>공사 먼지 내려앉은 욕실 바닥까지</h3>
       <p>문틀 보호필름 자국, 붙박이장·수납장 속, 창틀 레일, 주방 후드, 욕실 배수구까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/suyeong-op21.jpg" alt="방 바닥 부스러기부터 후드 필터 속까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="수영구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/suyeong-op21.jpg" alt="방 바닥 부스러기부터 후드 필터 속까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 수영구</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">수영구 · 오피스텔 21평</span></div>
       <h3>방 바닥 부스러기부터 후드 필터 속까지</h3>
       <p>방 바닥, 창틀 레일, 주방 싱크·후드 필터, 욕실 배수구, 수납장 속, 시스템에어컨까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/dongnae-ho.jpg" alt="비닐 그대로 남은 욕실, 새집처럼" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="동래구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/dongnae-ho.jpg" alt="비닐 그대로 남은 욕실, 새집처럼" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 동래구</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">입주 호실청소</span><span class="area">동래구 · 아파트</span></div>
       <h3>비닐 그대로 남은 욕실, 새집처럼</h3>
       <p>샤워부스 비닐과 자재 부스러기, 주방, 방 바닥, 창틀, 수납장 서랍 속까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/jwacheon-22.jpg" alt="베란다 바닥 묵은 때부터 가스레인지까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="동구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jwacheon-22.jpg" alt="베란다 바닥 묵은 때부터 가스레인지까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 동구 좌천동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">동구 좌천동 · 아파트 22평</span></div>
       <h3>베란다 바닥 묵은 때부터 가스레인지까지</h3>
       <p>베란다 바닥 물때, 가스레인지, 욕실 배수구, 창틀 레일, 수납장, 방 바닥까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/haeundae47.jpg" alt="창틀 레일 모래부터 유리 얼룩까지, 새집 같은 출발" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/haeundae47.jpg" alt="창틀 레일 모래부터 유리 얼룩까지, 새집 같은 출발" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">부산 해운대구 · 아파트 47평</span></div>
       <h3>창틀 레일 모래부터 유리 얼룩까지, 새집 같은 출발</h3>
       <p>창틀 레일과 유리, 수납장·서랍 속, 욕실과 주방, 바닥까지 꼼꼼하게.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/yangjeong-3room.jpg" alt="가구 뒤 먼지 걷고, 방 바닥 결이 살아나게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yangjeong-3room.jpg" alt="가구 뒤 먼지 걷고, 방 바닥 결이 살아나게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구 양정동</span></div>
       <div class="bd"><div class="meta"><span class="tag">퇴실청소</span><span class="area">부산진구 양정동 · 해강쉐르빌 쓰리룸</span></div>
       <h3>가구 뒤 먼지 걷고, 방 바닥 결이 살아나게</h3>
       <p>침대 옆 틈과 가구 뒤 바닥 먼지, 욕실, 주방, 창틀 레일까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move floor" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/byeoksan.jpg" alt="공사 먼지 내려앉은 베란다, 같은 자리 다시 보기" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move floor" data-r="busan" data-g="해운대구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/byeoksan.jpg" alt="공사 먼지 내려앉은 베란다, 같은 자리 다시 보기" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 해운대구 좌동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">리모델링 후 이사청소</span><span class="area">해운대구 좌동 · 벽산2차 아파트 23평</span></div>
       <h3>공사 먼지 내려앉은 베란다, 같은 자리 다시 보기</h3>
       <p>리모델링 끝난 집의 베란다 바닥, 창틀 레일, 주방 싱크볼·상판, 방 바닥까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/maison-14.jpg" alt="배수구 속 머리카락부터 창틀 레일까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="부산 기타" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/maison-14.jpg" alt="배수구 속 머리카락부터 창틀 레일까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산</span></div>
       <div class="bd"><div class="meta"><span class="tag">퇴실청소</span><span class="area">부산 · 메종나인 14평</span></div>
       <h3>배수구 속 머리카락부터 창틀 레일까지</h3>
       <p>욕실 배수구, 주방 후드, 창틀 레일까지 다음 입주 준비 끝.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/yeonsan-apt.jpg" alt="창틀 레일 홈부터 주방 하부장까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="연제구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yeonsan-apt.jpg" alt="창틀 레일 홈부터 주방 하부장까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 연제구 연산동</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">연제구 연산동 · 아파트</span></div>
       <h3>창틀 레일 홈부터 주방 하부장까지</h3>
       <p>창틀 레일, 주방 후드, 하부장 속까지 빈집 구석구석.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/mangmi-op.jpg" alt="창틀 레일 홈부터 수납장 안까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="수영구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/mangmi-op.jpg" alt="창틀 레일 홈부터 수납장 안까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 수영구 망미동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">퇴실청소</span><span class="area">수영구 망미동 · 세영리첸시아 오피스텔</span></div>
       <h3>창틀 레일 홈부터 수납장 안까지</h3>
       <p>창틀 레일, 하이라이트 상판, 싱크대 배수구, 세면대, 붙박이장·수납장 안쪽.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/yangjeong-20.jpg" alt="계단 있는 복층, 공간별로 하나씩" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yangjeong-20.jpg" alt="계단 있는 복층, 공간별로 하나씩" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구 양정동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">부산진구 양정동 · 복층 20평</span></div>
       <h3>계단 있는 복층, 공간별로 하나씩</h3>
       <p>서랍·수납장을 다 열고 시작해서 주방, 계단, 위층까지 공간별로 정리했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="gimhae" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/samun-11.jpg" alt="누런 후드 필터, 원래 색으로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="gimhae" data-g="김해" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/samun-11.jpg" alt="누런 후드 필터, 원래 색으로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 김해 삼문동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">퇴실청소</span><span class="area">김해 삼문동 · 피오니빌 원룸 11평</span></div>
       <h3>누런 후드 필터, 원래 색으로</h3>
       <p>후드 필터, 가스레인지 버너 받침·상판, 싱크대 배수구까지 분해 세척.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="changwon" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/forena.jpg" alt="떼어낼 수 있는 건 다 떼어서, 안쪽까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="changwon" data-g="창원권" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/forena.jpg" alt="떼어낼 수 있는 건 다 떼어서, 안쪽까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 창원 성산구</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">창원 성산구 · 포레나대원 아파트 35평</span></div>
       <h3>떼어낼 수 있는 건 다 떼어서, 안쪽까지</h3>
       <p>욕실 환풍기 커버, 배수구 분해, 붙박이장·주방 서랍 분리, 걸레받이 안쪽까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/yeonsan-16.jpg" alt="세면대 물때, 테두리까지 하얗게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="연제구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/yeonsan-16.jpg" alt="세면대 물때, 테두리까지 하얗게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 연제구 연산동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">연제구 연산동 · 양지맨션 16평</span></div>
       <h3>세면대 물때, 테두리까지 하얗게</h3>
       <p>욕실 배수구, 변기 아래 이음부, 세면대·수전, 타일 줄눈까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move floor" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/mangmi-sk.jpg" alt="공사 먼지 걷어내고, 새로 고친 집 그대로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="부산진구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/jeonpo-10.jpg" alt="물때 얼룩진 베란다, 줄눈까지 환하게" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 부산진구 전포동</span></div>
+      <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">부산진구 전포동 · 주상복합 10평</span></div>
+      <h3>물때 얼룩진 베란다, 줄눈까지 환하게</h3>
+      <p>베란다 바닥 물때를 걷어내고, 후드 필터 기름때·배수구 거름망·수납장과 냉장고 칸칸이 닦았어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move floor" data-r="busan" data-g="수영구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/mangmi-sk.jpg" alt="공사 먼지 걷어내고, 새로 고친 집 그대로" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 수영구 망미동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">인테리어 후 청소</span><span class="area">수영구 망미동 · 수영SK뷰 아파트 35평</span></div>
       <h3>공사 먼지 걷어내고, 새로 고친 집 그대로</h3>
       <p>창틀 레일, 주방 서랍, 에어컨 필터, 다용도실 바닥, 욕실, 수납장까지.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
-    <a class="case" data-t="move" data-r="busan" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
-      <div class="ph"><img src="/img/cases/choryang-14.jpg" alt="싱크볼 물때부터 에어컨 필터까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="vb">▶ 영상 있음</span></div>
+    <a class="case" data-t="move" data-r="busan" data-g="동구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/choryang-14.jpg" alt="싱크볼 물때부터 에어컨 필터까지" loading="lazy"><span class="b1">Before</span><span class="b2">After</span><span class="loc">📍 동구 초량동</span><span class="vb">▶ 영상 있음</span></div>
       <div class="bd"><div class="meta"><span class="tag">이사청소</span><span class="area">동구 초량동 · 복층 오피스텔 14평</span></div>
       <h3>싱크볼 물때부터 에어컨 필터까지</h3>
       <p>싱크볼 물때, 인덕션, 냉장고 선반·서랍, 에어컨 필터, 욕실 환풍구·배수구, 수납장.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="동구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/choryang-lotte.jpg" alt="시스템에어컨 필터까지 분리해서" loading="lazy"><span class="loc tl">📍 동구 초량동</span></div>
+      <div class="bd"><div class="meta"><span class="tag">입주청소</span><span class="area">동구 초량동 · 롯데캐슬드메르 오피스텔</span></div>
+      <h3>시스템에어컨 필터까지 분리해서</h3>
+      <p>시스템에어컨 필터를 분리해 닦고, 냉장고·창틀·수납장·욕실까지 마무리했어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="연제구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/geoje-centralxi.jpg" alt="욕실 배수구 트랩까지 분해 세척" loading="lazy"><span class="loc tl">📍 연제구 거제동</span></div>
+      <div class="bd"><div class="meta"><span class="tag">입주청소</span><span class="area">연제구 거제동 · 거제센트럴자이 아파트</span></div>
+      <h3>욕실 배수구 트랩까지 분해 세척</h3>
+      <p>욕실 배수구를 분해해 세척하고, 수전·변기·욕조와 드레스룸, 창틀까지 정리했어요.</p>
+      <span class="more">작업 보기 →</span></div>
+    </a>
+    <a class="case" data-t="move" data-r="busan" data-g="수영구" href="https://blog.naver.com/landys_earningplace" target="_blank" rel="noopener">
+      <div class="ph"><img src="/img/cases/suyeong-hillstate.jpg" alt="새 아파트 창틀 레일, 공사 분진부터" loading="lazy"><span class="loc tl">📍 수영구 수영동</span></div>
+      <div class="bd"><div class="meta"><span class="tag">입주청소</span><span class="area">수영구 수영동 · 힐스테이트센텀더퍼스트 아파트</span></div>
+      <h3>새 아파트 창틀 레일, 공사 분진부터</h3>
+      <p>창틀 레일 홈의 공사 분진을 닦아내고, 창호 프레임·바닥·붙박이장 안쪽까지 살펴 하자는 사진으로 공유했어요.</p>
       <span class="more">작업 보기 →</span></div>
     </a>
   </div>
@@ -456,13 +587,18 @@
 
 <div class="mcall"><a href="tel:01071932246">📞 전화 견적</a><a class="k" href="https://open.kakao.com/o/sYf6Guvi">💬 오픈채팅</a></div>
 <script>
-var FT='all',FR='all';function apply(){document.querySelectorAll('.case').forEach(function(c){c.classList.toggle('hide',(FT!=='all'&&c.dataset.t.split(' ').indexOf(FT)<0)||(FR!=='all'&&c.dataset.r!==FR))})}
+var FT='all',FR='all',FG='';function apply(){document.querySelectorAll('.case').forEach(function(c){c.classList.toggle('hide',(FT!=='all'&&c.dataset.t.split(' ').indexOf(FT)<0)||(FR!=='all'&&c.dataset.r!==FR)||(FG&&c.dataset.g!==FG))});var gs=document.getElementById('gsel');if(gs){gs.classList.toggle('on',!!FG);gs.querySelector('b').textContent=FG}document.querySelectorAll('.rs-bars button,.rs-sum button').forEach(function(x){x.classList.toggle('on',(x.dataset.g&&x.dataset.g===FG)||(x.dataset.rr&&!FG&&x.dataset.rr===FR&&FR!=='all'))})}
 document.querySelectorAll('.filters button[data-f]').forEach(function(b){b.onclick=function(){
   document.querySelectorAll('.filters button[data-f]').forEach(function(x){x.classList.toggle('on',x===b)});FT=b.dataset.f;apply();
 }});
 document.querySelectorAll('.filters button[data-r]').forEach(function(b){b.onclick=function(){
-  document.querySelectorAll('.filters button[data-r]').forEach(function(x){x.classList.toggle('on',x===b)});FR=b.dataset.r;apply();
+  document.querySelectorAll('.filters button[data-r]').forEach(function(x){x.classList.toggle('on',x===b)});FR=b.dataset.r;FG='';apply();
 }});
+function setR(r){document.querySelectorAll('.filters button[data-r]').forEach(function(x){x.classList.toggle('on',x.dataset.r===r)});FR=r}
+function go(){var c=document.querySelector('.filters.rf');if(c)c.scrollIntoView({behavior:'smooth'})}
+document.querySelectorAll('.rs-bars button').forEach(function(b){b.onclick=function(){if(FG===b.dataset.g){FG=''}else{FG=b.dataset.g;setR(b.dataset.r)}apply();if(FG)go()}});
+document.querySelectorAll('.rs-sum button').forEach(function(b){b.onclick=function(){FG='';setR(FR===b.dataset.rr?'all':b.dataset.rr);apply();go()}});
+var gc=document.getElementById('gclr');if(gc)gc.onclick=function(){FG='';setR('all');apply()};
 (function(){var m=location.search.match(/[?&]r=(\w+)/);if(m){var b=document.querySelector('.filters button[data-r="'+m[1]+'"]');if(b){b.click();setTimeout(function(){document.querySelector('.filters').scrollIntoView({behavior:'smooth'})},300)}}})();
 (function(){var m=location.search.match(/[?&]f=(\w+)/);if(m){var b=document.querySelector('.filters button[data-f="'+m[1]+'"]');if(b){b.click();setTimeout(function(){document.querySelector('.filters').scrollIntoView({behavior:'smooth'})},300)}}})();
 </script>
