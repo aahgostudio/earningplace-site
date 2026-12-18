@@ -5,10 +5,16 @@ import json, re, html, datetime, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 cases = json.loads((R/'ritz/cases/cases.json').read_text(encoding='utf-8'))
 e = html.escape
+def region(a):
+    if '울산' in a: return 'ulsan'
+    if '창원' in a or '마산' in a or '진해' in a: return 'changwon'
+    if '김해' in a: return 'gimhae'
+    if '양산' in a: return 'yangsan'
+    return 'busan'
 def card(c):
     b = '<span class="b1">Before</span><span class="b2">After</span>' if c.get('badges') else ''
     if c.get('video'): b += '<span class="vb">▶ 영상 있음</span>'
-    return (f'    <a class="case" data-t="{" ".join(c["t"])}" href="{e(c["href"])}" target="_blank" rel="noopener">\n'
+    return (f'    <a class="case" data-t="{" ".join(c["t"])}" data-r="{region(c["area"])}" href="{e(c["href"])}" target="_blank" rel="noopener">\n'
             f'      <div class="ph"><img src="/img/cases/{c["img"]}.jpg" alt="{e(c["title"])}" loading="lazy">{b}</div>\n'
             f'      <div class="bd"><div class="meta"><span class="tag">{e(c["tag"])}</span><span class="area">{e(c["area"])}</span></div>\n'
             f'      <h3>{e(c["title"])}</h3>\n      <p>{e(c["desc"])}</p>\n      <span class="more">{e(c.get("more","작업 보기 →"))}</span></div>\n    </a>\n')
@@ -25,6 +31,11 @@ def hcard(c):
 p = R/'ritz/cases/index.html'; s = p.read_text(encoding='utf-8')
 s = re.sub(r'(<div class="cases">\n).*?(  </div>\n  <div class="morebox">)', lambda m: m.group(1)+''.join(card(c) for c in cases)+m.group(2), s, flags=re.S)
 s = fill_reels(s)
+from collections import Counter
+RC = Counter(region(c['area']) for c in cases)
+for k in ['busan','ulsan','changwon','gimhae','yangsan']:
+    s = re.sub(r'(<button data-r="'+k+r'">[^<]*<i>)\d*(</i>)', lambda m: m.group(1)+str(RC.get(k,0))+m.group(2), s)
+s = re.sub(r'(<button class="on" data-r="all">[^<]*<i>)\d*(</i>)', lambda m: m.group(1)+str(len(cases))+m.group(2), s)
 p.write_text(s, encoding='utf-8')
 h = R/'index.html'; t = h.read_text(encoding='utf-8')
 t = re.sub(r'(<div class="hcases">\n).*?(  </div><!--/hcases-->)', lambda m: m.group(1)+''.join(hcard(c) for c in cases[:3])+m.group(2), t, flags=re.S)
