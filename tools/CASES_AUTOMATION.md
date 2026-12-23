@@ -42,7 +42,7 @@
   포스터: `ffmpeg -ss 0.5 -i video/cases/<id>.mp4 -frames:v 1 -q:v 4 video/cases/<id>.jpg`
 - 2초 간격 프레임 시트를 만들어 직접 보고, 손님 가게 이름·간판·전화번호·사람 얼굴이 읽히는 구간은 boxblur로 가린다(예: 봉황동 2.35~4.55초 유리문 글씨).
 - `clean/cases/videos.json` 맨 앞에 `{"id","tag","title","note"}` 추가(title은 릴스 첫 자막 요약, note는 한 줄), cases.json 그 사례에 `"video": "<id>"`.
-- 홈·/ritz에는 videos.json 앞 4편만, 사례 페이지에는 전부 나간다. 영상은 하루 최대 2편.
+- 홈·/ritz에는 videos.json 앞 4편만, 사례 페이지에는 전부 나간다. 영상 개수 제한 없음(대표님 2026-12-23: "영상 올리는 건 갯수 리미트 하지 말자") — 그날 추가하는 사례에 완성 릴스가 있으면 전부 넣는다.
 - 입주·이사 사례는 `t`에 `move`, 특수청소는 `special`.
 
 ## 지역 표시·지역별 현황 — 2026-12-18 추가
