@@ -103,6 +103,23 @@
   "video": "jidaeru"
  },
  {
+  "id": "suyeongro-stairs-1226",
+  "date": "2026-12-26",
+  "t": [
+   "biz"
+  ],
+  "img": "suyeongro-stairs-1226",
+  "badges": true,
+  "tag": "계단청소",
+  "area": "부산 · 상가건물 계단",
+  "title": "모서리마다 낀 검은 때, 한 칸씩 손으로",
+  "desc": "층계참 바닥은 세제 거품을 내 문질러 닦고, 계단은 한 칸씩 손걸레로 모서리까지 닦은 뒤 밀대로 마무리했어요.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "video": "suyeongro1226v",
+  "src": "02 상가·건물/261226(토)_수영로42 건물_상업시설계단청소"
+ },
+ {
   "id": "haeundae-jung-shop-50",
   "date": "2026-12-23",
   "t": [
@@ -372,6 +389,23 @@
   "href": "https://blog.naver.com/landys_earningplace",
   "more": "작업 보기 →",
   "src": "05 특수/260228(토)_에어컨"
+ },
+ {
+  "id": "yeonje-villa-12",
+  "date": "2026-12-26",
+  "t": [
+   "move"
+  ],
+  "img": "yeonje-villa-12",
+  "badges": true,
+  "tag": "이사청소",
+  "area": "연제구 · 빌라 12평",
+  "title": "녹물 때 낀 배수구, 하트 무늬가 다시",
+  "desc": "다용도실 배수구 뚜껑을 빼 안쪽까지 닦고, 다용도실 바닥·창틀 레일·보일러 위 먼지와 조명 커버·후드 필터까지 분리해 챙겼어요.",
+  "href": "https://blog.naver.com/landys_earningplace",
+  "more": "작업 보기 →",
+  "video": "yeonje1226v",
+  "src": "01 입주·이사/261226(토)_연제구_연수로87번길 빌라_이사청소_12평"
  },
  {
   "id": "sinpyeong-yehun-1224",
