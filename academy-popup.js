@@ -7,7 +7,7 @@
   if (today > END) return;
   try { if ((localStorage.getItem(KEY) || '') >= today) return; } catch (e) {}
 
-  var IMGS = ['card1', 'card5', 'card2', 'card4', 'card3'];
+  var IMGS = ['d1', 'd2', 'd3', 'd4', 'd5'];
   var css = '' +
     '.ap-bg{position:fixed;inset:0;background:rgba(6,14,36,.72);z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px;animation:apf .25s ease}' +
     '@keyframes apf{from{opacity:0}to{opacity:1}}' +
@@ -32,7 +32,7 @@
   bg.innerHTML =
     '<div class="ap" role="dialog" aria-label="리츠 아카데미 창업반 1기 모집">' +
       '<div class="ap-track">' + IMGS.map(function (n, i) {
-        return '<img src="' + base + n + '.jpg?v=1217b" alt="창업반 안내 ' + (i + 1) + '/' + IMGS.length + '"' + (i ? ' loading="lazy"' : '') + '>';
+        return '<img src="' + base + n + '.jpg?v=0102" alt="창업반 안내 ' + (i + 1) + '/' + IMGS.length + '"' + (i ? ' loading="lazy"' : '') + '>';
       }).join('') + '</div>' +
       '<div class="ap-dots">' + IMGS.map(function (_, i) { return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join('') + '</div>' +
       '<div class="ap-cta"><a class="t" href="tel:01071932246">📞 상담 전화</a>' +
